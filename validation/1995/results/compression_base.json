@@ -1,0 +1,29 @@
+{
+  "scigrid_de": {
+    "cost": 1340614.116212892,
+    "network_snapshots": 24,
+    "nc_zip": 744790,
+    "csv": 1810649,
+    "csv_zip": 559591,
+    "nc": 2428060,
+    "nc_level9": 2422660
+  },
+  "british_isles_grid": {
+    "cost": 4276.807029647556,
+    "network_snapshots": 96,
+    "nc_zip": 1281012,
+    "csv": 5655168,
+    "csv_zip": 1331313,
+    "nc": 3420393,
+    "nc_level9": 3401381
+  },
+  "europe_bidding_zones": {
+    "cost": 78340852.89027241,
+    "network_snapshots": 336,
+    "nc_zip": 3335538,
+    "csv": 11835956,
+    "csv_zip": 3450996,
+    "nc": 8581334,
+    "nc_level9": 8574592
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "base": {
+    "objective": 4158106838.9125595,
+    "cost_error": 2.86102294921875e-06,
+    "eq_max": 4.3655745685100555e-11,
+    "box_max": 0.0,
+    "flow_error": 0.0,
+    "link_error": 0.0,
+    "ramp_count": 30820,
+    "ramp_violations": 0,
+    "ramp_excess": 0.0,
+    "binding": 889,
+    "shed": 0.0,
+    "inequality_max": 0.0
+  },
+  "fix": {
+    "objective": 4158106838.9125595,
+    "cost_error": 2.86102294921875e-06,
+    "eq_max": 4.3655745685100555e-11,
+    "box_max": 0.0,
+    "flow_error": 0.0,
+    "link_error": 0.0,
+    "ramp_count": 30820,
+    "ramp_violations": 0,
+    "ramp_excess": 0.0,
+    "binding": 889,
+    "shed": 0.0,
+    "inequality_max": 0.0
+  },
+  "scipy": 4158106838.9124527
+}

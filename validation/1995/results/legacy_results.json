@@ -1,0 +1,163 @@
+{
+  "oldwrite": {
+    "zero": [
+      10.0,
+      20.0
+    ],
+    "gap": [
+      10.0,
+      20.0
+    ],
+    "nonzero": [
+      35.0,
+      45.0
+    ]
+  },
+  "corewrite": {
+    "zero": [
+      10.0,
+      20.0
+    ],
+    "gap": [
+      100.0,
+      100.0
+    ],
+    "nonzero": [
+      35.0,
+      45.0
+    ]
+  },
+  "oldread": {
+    "old/zero/csv": [
+      100.0,
+      100.0
+    ],
+    "old/zero/history.nc": [
+      100.0,
+      100.0
+    ],
+    "old/gap/csv": [
+      100.0,
+      100.0
+    ],
+    "old/gap/history.nc": [
+      100.0,
+      100.0
+    ],
+    "old/nonzero/csv": [
+      35.0,
+      45.0
+    ],
+    "old/nonzero/history.nc": [
+      35.0,
+      45.0
+    ],
+    "core/zero/csv": [
+      10.0,
+      20.0
+    ],
+    "core/zero/history.nc": [
+      10.0,
+      20.0
+    ],
+    "core/gap/csv": [
+      10.0,
+      20.0
+    ],
+    "core/gap/history.nc": [
+      10.0,
+      20.0
+    ],
+    "core/nonzero/csv": [
+      35.0,
+      45.0
+    ],
+    "core/nonzero/history.nc": [
+      35.0,
+      45.0
+    ]
+  },
+  "coreread": {
+    "old/zero/csv": [
+      100.0,
+      100.0
+    ],
+    "old/zero/history.nc": [
+      100.0,
+      100.0
+    ],
+    "old/gap/csv": [
+      100.0,
+      100.0
+    ],
+    "old/gap/history.nc": [
+      100.0,
+      100.0
+    ],
+    "old/nonzero/csv": [
+      100.0,
+      100.0
+    ],
+    "old/nonzero/history.nc": [
+      100.0,
+      100.0
+    ],
+    "core/zero/csv": [
+      10.0,
+      20.0
+    ],
+    "core/zero/history.nc": [
+      10.0,
+      20.0
+    ],
+    "core/gap/csv": [
+      100.0,
+      100.0
+    ],
+    "core/gap/history.nc": [
+      100.0,
+      100.0
+    ],
+    "core/nonzero/csv": [
+      35.0,
+      45.0
+    ],
+    "core/nonzero/history.nc": [
+      35.0,
+      45.0
+    ],
+    "explicit/zero/csv": [
+      10.0,
+      20.0
+    ],
+    "explicit/zero/history.nc": [
+      10.0,
+      20.0
+    ],
+    "explicit/nonzero/csv": [
+      35.0,
+      45.0
+    ],
+    "explicit/nonzero/history.nc": [
+      35.0,
+      45.0
+    ]
+  },
+  "old_csv_files": [
+    "buses.csv",
+    "crs.json",
+    "generators.csv",
+    "loads-p_set.csv",
+    "loads.csv",
+    "meta.json",
+    "network.csv",
+    "snapshots.csv"
+  ],
+  "old_csv_all_equal": true,
+  "old_nc_sha256": [
+    "00abb14789386cbdd6c9316c2eff831bc225ebe72b9755de488c1bb1d35c8c69",
+    "00abb14789386cbdd6c9316c2eff831bc225ebe72b9755de488c1bb1d35c8c69"
+  ],
+  "old_nc_bytes_equal": true,
+  "old_nc_datasets_identical": true
+}

@@ -1,0 +1,35 @@
+{
+  "scigrid_de": {
+    "cost": 1340614.116212892,
+    "network_snapshots": 24,
+    "nc_zip": 753432,
+    "csv": 1904419,
+    "csv_zip": 563105,
+    "nc": 2484520,
+    "nc_level9": 2477930,
+    "restart_cost_default": 770642.4015147731,
+    "restart_cost_level9": 770642.4015147731
+  },
+  "british_isles_grid": {
+    "cost": 4276.807029647556,
+    "network_snapshots": 96,
+    "nc_zip": 1303119,
+    "csv": 6273455,
+    "csv_zip": 1341200,
+    "nc": 3552049,
+    "nc_level9": 3533017,
+    "restart_cost_default": 31365.979206469106,
+    "restart_cost_level9": 31365.979206469106
+  },
+  "europe_bidding_zones": {
+    "cost": 78340852.89027241,
+    "network_snapshots": 336,
+    "nc_zip": 3343820,
+    "csv": 12196844,
+    "csv_zip": 3453468,
+    "nc": 8602391,
+    "nc_level9": 8595324,
+    "restart_cost_default": 78122575.43184122,
+    "restart_cost_level9": 78122575.43184122
+  }
+}

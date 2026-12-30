@@ -1,0 +1,31 @@
+{
+  "base": {
+    "objective": 24878857.538005814,
+    "cost_error": 7.450580596923828e-09,
+    "eq_max": 2.2855601855553687e-09,
+    "box_max": 0.0,
+    "flow_error": 1.824446371756494e-09,
+    "link_error": 0.0,
+    "ramp_count": 9500,
+    "ramp_violations": 0,
+    "ramp_excess": 5.684341886080802e-14,
+    "binding": 157,
+    "shed": 0.0,
+    "inequality_max": 8.176357368938625e-10
+  },
+  "fix": {
+    "objective": 24878857.538005814,
+    "cost_error": 7.450580596923828e-09,
+    "eq_max": 2.2855601855553687e-09,
+    "box_max": 0.0,
+    "flow_error": 1.824446371756494e-09,
+    "link_error": 0.0,
+    "ramp_count": 9500,
+    "ramp_violations": 0,
+    "ramp_excess": 5.684341886080802e-14,
+    "binding": 157,
+    "shed": 0.0,
+    "inequality_max": 8.176357368938625e-10
+  },
+  "scipy": 24878857.537991222
+}

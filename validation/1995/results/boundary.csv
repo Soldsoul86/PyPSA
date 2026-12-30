@@ -1,0 +1,899 @@
+grid,revision,component,name,carrier,MW_before,MW_after,absolute_change_MW,limit_MW,excess_MW
+scigrid_de,base,Generator,1 Gas,Gas,-0.0,-0.0,0.0,121.0,0
+scigrid_de,base,Generator,1 Hard Coal,Hard Coal,-0.0,-0.0,0.0,244.8,0
+scigrid_de,base,Generator,102 Gas,Gas,-0.0,-0.0,0.0,67.9,0
+scigrid_de,base,Generator,111 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,base,Generator,112 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,base,Generator,114 Hard Coal,Hard Coal,-0.0,-0.0,0.0,17.1,0
+scigrid_de,base,Generator,115 Brown Coal,Brown Coal,-0.0,1166.3294113501645,1166.3294113501645,2838.0,0
+scigrid_de,base,Generator,116 Gas,Gas,-0.0,-0.0,0.0,543.3,0
+scigrid_de,base,Generator,118 Gas,Gas,-0.0,-0.0,0.0,95.0,0
+scigrid_de,base,Generator,119 Brown Coal,Brown Coal,9.3,5.58,3.7200000000000006,5.58,0
+scigrid_de,base,Generator,119 Gas,Gas,-0.0,-0.0,0.0,16.9,0
+scigrid_de,base,Generator,119 Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,base,Generator,121 Brown Coal,Brown Coal,24.6,14.76,9.840000000000002,14.76,0
+scigrid_de,base,Generator,123_220kV Brown Coal,Brown Coal,1840.0672526363833,1007.4130941445807,832.6541584918026,2073.0,0
+scigrid_de,base,Generator,123_220kV Gas,Gas,-0.0,-0.0,0.0,96.5,0
+scigrid_de,base,Generator,126 Gas,Gas,-0.0,-0.0,0.0,2.0,0
+scigrid_de,base,Generator,127 Brown Coal,Brown Coal,1800.0,1080.0,720.0,1080.0,0
+scigrid_de,base,Generator,129_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,base,Generator,12_220kV Gas,Gas,-0.0,-0.0,0.0,150.0,0
+scigrid_de,base,Generator,130 Hard Coal,Hard Coal,-0.0,-0.0,0.0,76.5,0
+scigrid_de,base,Generator,131 Gas,Gas,-0.0,-0.0,0.0,586.3,0
+scigrid_de,base,Generator,133 Brown Coal,Brown Coal,137.0,82.2,54.8,82.2,0
+scigrid_de,base,Generator,134 Brown Coal,Brown Coal,118.0,70.8,47.2,70.8,0
+scigrid_de,base,Generator,136 Gas,Gas,-0.0,-0.0,0.0,838.0,0
+scigrid_de,base,Generator,136 Hard Coal,Hard Coal,-0.0,-0.0,0.0,688.5,0
+scigrid_de,base,Generator,137 Gas,Gas,-0.0,-0.0,0.0,11.4,0
+scigrid_de,base,Generator,139 Hard Coal,Hard Coal,-0.0,-0.0,0.0,684.0,0
+scigrid_de,base,Generator,140 Gas,Gas,-0.0,-0.0,0.0,11.1,0
+scigrid_de,base,Generator,141 Gas,Gas,-0.0,-0.0,0.0,64.7,0
+scigrid_de,base,Generator,142 Gas,Gas,-0.0,-0.0,0.0,9.8,0
+scigrid_de,base,Generator,142 Hard Coal,Hard Coal,-0.0,-0.0,0.0,404.1,0
+scigrid_de,base,Generator,145 Brown Coal,Brown Coal,75.3,45.18,30.119999999999997,45.18,0
+scigrid_de,base,Generator,145 Gas,Gas,-0.0,-0.0,0.0,536.5,0
+scigrid_de,base,Generator,146 Gas,Gas,-0.0,-0.0,0.0,84.0,0
+scigrid_de,base,Generator,147 Gas,Gas,-0.0,-0.0,0.0,230.0,0
+scigrid_de,base,Generator,148 Gas,Gas,-0.0,-0.0,0.0,10.2,0
+scigrid_de,base,Generator,150 Gas,Gas,-0.0,-0.0,0.0,15.8,0
+scigrid_de,base,Generator,156_220kV Brown Coal,Brown Coal,28.9,17.34,11.559999999999999,17.34,0
+scigrid_de,base,Generator,157_220kV Brown Coal,Brown Coal,-0.0,514.1999999999999,514.1999999999999,514.1999999999999,0
+scigrid_de,base,Generator,157_220kV Gas,Gas,-0.0,-0.0,0.0,22.0,0
+scigrid_de,base,Generator,16 Gas,Gas,-0.0,-0.0,0.0,11.4,0
+scigrid_de,base,Generator,160_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,92.7,0
+scigrid_de,base,Generator,161 Gas,Gas,-0.0,-0.0,0.0,58.58,0
+scigrid_de,base,Generator,166 Gas,Gas,-0.0,-0.0,0.0,333.6,0
+scigrid_de,base,Generator,166 Hard Coal,Hard Coal,-0.0,-0.0,0.0,1192.05,0
+scigrid_de,base,Generator,167 Gas,Gas,-0.0,-0.0,0.0,26.0,0
+scigrid_de,base,Generator,169 Gas,Gas,-0.0,-0.0,0.0,33.7,0
+scigrid_de,base,Generator,170 Gas,Gas,-0.0,-0.0,0.0,23.1,0
+scigrid_de,base,Generator,174 Gas,Gas,-0.0,-0.0,0.0,24.5,0
+scigrid_de,base,Generator,175 Hard Coal,Hard Coal,-0.0,-0.0,0.0,85.5,0
+scigrid_de,base,Generator,176 Gas,Gas,-0.0,-0.0,0.0,3.3,0
+scigrid_de,base,Generator,178 Gas,Gas,-0.0,-0.0,0.0,9.2,0
+scigrid_de,base,Generator,180 Gas,Gas,-0.0,-0.0,0.0,25.4,0
+scigrid_de,base,Generator,183 Gas,Gas,-0.0,-0.0,0.0,22.5,0
+scigrid_de,base,Generator,183 Hard Coal,Hard Coal,-0.0,-0.0,0.0,689.4,0
+scigrid_de,base,Generator,184_220kV Gas,Gas,-0.0,-0.0,0.0,22.3,0
+scigrid_de,base,Generator,188 Gas,Gas,-0.0,-0.0,0.0,274.0,0
+scigrid_de,base,Generator,18_220kV Gas,Gas,-0.0,-0.0,0.0,52.8,0
+scigrid_de,base,Generator,19 Gas,Gas,-0.0,-0.0,0.0,10.6,0
+scigrid_de,base,Generator,19 Hard Coal,Hard Coal,-0.0,333.0,333.0,333.0,0
+scigrid_de,base,Generator,190 Gas,Gas,-0.0,-0.0,0.0,13.4,0
+scigrid_de,base,Generator,194 Hard Coal,Hard Coal,-0.0,-0.0,0.0,915.3000000000001,0
+scigrid_de,base,Generator,196 Hard Coal,Hard Coal,-0.0,-0.0,0.0,625.5,0
+scigrid_de,base,Generator,198 Gas,Gas,-0.0,-0.0,0.0,15.0,0
+scigrid_de,base,Generator,200 Brown Coal,Brown Coal,11.0,16.5,5.5,16.5,0
+scigrid_de,base,Generator,200 Gas,Gas,-0.0,-0.0,0.0,7.4,0
+scigrid_de,base,Generator,201_220kV Gas,Gas,-0.0,-0.0,0.0,58.1,0
+scigrid_de,base,Generator,202 Gas,Gas,-0.0,-0.0,0.0,1870.1,0
+scigrid_de,base,Generator,202 Nuclear,Nuclear,225.7230295038126,398.7,172.9769704961874,398.7,0
+scigrid_de,base,Generator,203 Gas,Gas,-0.0,-0.0,0.0,20.5,0
+scigrid_de,base,Generator,204 Hard Coal,Hard Coal,-0.0,-0.0,0.0,279.0,0
+scigrid_de,base,Generator,205 Gas,Gas,-0.0,-0.0,0.0,417.0,0
+scigrid_de,base,Generator,209 Hard Coal,Hard Coal,-0.0,-0.0,0.0,23.400000000000002,0
+scigrid_de,base,Generator,21 Gas,Gas,-0.0,-0.0,0.0,127.0,0
+scigrid_de,base,Generator,21 Hard Coal,Hard Coal,-0.0,-0.0,0.0,174.6,0
+scigrid_de,base,Generator,211 Hard Coal,Hard Coal,-0.0,-0.0,0.0,648.9,0
+scigrid_de,base,Generator,213 Gas,Gas,-0.0,-0.0,0.0,104.6,0
+scigrid_de,base,Generator,214 Gas,Gas,-0.0,-0.0,0.0,27.0,0
+scigrid_de,base,Generator,215 Gas,Gas,-0.0,-0.0,0.0,47.2,0
+scigrid_de,base,Generator,217 Gas,Gas,-0.0,-0.0,0.0,108.0,0
+scigrid_de,base,Generator,217 Hard Coal,Hard Coal,-0.0,-0.0,0.0,457.2,0
+scigrid_de,base,Generator,219 Gas,Gas,-0.0,-0.0,0.0,254.5,0
+scigrid_de,base,Generator,222 Gas,Gas,-0.0,-0.0,0.0,99.0,0
+scigrid_de,base,Generator,223 Gas,Gas,-0.0,-0.0,0.0,87.0,0
+scigrid_de,base,Generator,225 Gas,Gas,-0.0,-0.0,0.0,11.6,0
+scigrid_de,base,Generator,225 Hard Coal,Hard Coal,-0.0,-0.0,0.0,12.06,0
+scigrid_de,base,Generator,226 Gas,Gas,-0.0,-0.0,0.0,20.0,0
+scigrid_de,base,Generator,229 Gas,Gas,-0.0,-0.0,0.0,24.5,0
+scigrid_de,base,Generator,229 Hard Coal,Hard Coal,-0.0,-0.0,0.0,1762.2,0
+scigrid_de,base,Generator,233_220kV Gas,Gas,-0.0,-0.0,0.0,4.0,0
+scigrid_de,base,Generator,233_220kV Hard Coal,Hard Coal,-0.0,18.63,18.63,18.63,0
+scigrid_de,base,Generator,239 Gas,Gas,-0.0,-0.0,0.0,800.0,0
+scigrid_de,base,Generator,240 Gas,Gas,-0.0,-0.0,0.0,126.0,0
+scigrid_de,base,Generator,245 Hard Coal,Hard Coal,-0.0,55.35,55.35,55.35,0
+scigrid_de,base,Generator,246 Hard Coal,Hard Coal,-0.0,459.0,459.0,459.0,0
+scigrid_de,base,Generator,248_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,805.5,0
+scigrid_de,base,Generator,254 Gas,Gas,-0.0,-0.0,0.0,10.7,0
+scigrid_de,base,Generator,258 Gas,Gas,-0.0,-0.0,0.0,32.0,0
+scigrid_de,base,Generator,260 Hard Coal,Hard Coal,-0.0,124.65,124.65,124.65,0
+scigrid_de,base,Generator,266 Gas,Gas,-0.0,-0.0,0.0,59.9,0
+scigrid_de,base,Generator,26_220kV Nuclear,Nuclear,-0.0,-0.0,0.0,423.0,0
+scigrid_de,base,Generator,270 Gas,Gas,-0.0,-0.0,0.0,50.0,0
+scigrid_de,base,Generator,275 Gas,Gas,-0.0,-0.0,0.0,42.0,0
+scigrid_de,base,Generator,276 Hard Coal,Hard Coal,-0.0,-0.0,0.0,99.0,0
+scigrid_de,base,Generator,279_220kV Brown Coal,Brown Coal,-0.0,54.48,54.48,54.48,0
+scigrid_de,base,Generator,28 Hard Coal,Hard Coal,-0.0,-0.0,0.0,234.0,0
+scigrid_de,base,Generator,281_220kV Gas,Gas,-0.0,-0.0,0.0,74.0,0
+scigrid_de,base,Generator,285 Gas,Gas,-0.0,-0.0,0.0,18.1,0
+scigrid_de,base,Generator,287 Gas,Gas,-0.0,-0.0,0.0,64.0,0
+scigrid_de,base,Generator,288 Hard Coal,Hard Coal,-0.0,-0.0,0.0,16.650000000000002,0
+scigrid_de,base,Generator,289 Gas,Gas,-0.0,-0.0,0.0,33.4,0
+scigrid_de,base,Generator,289 Hard Coal,Hard Coal,-0.0,-0.0,0.0,714.6,0
+scigrid_de,base,Generator,291 Brown Coal,Brown Coal,-0.0,641.8943629478298,641.8943629478298,663.0,0
+scigrid_de,base,Generator,292_220kV Brown Coal,Brown Coal,-0.0,-0.0,0.0,12.18,0
+scigrid_de,base,Generator,292_220kV Gas,Gas,-0.0,-0.0,0.0,216.0,0
+scigrid_de,base,Generator,294 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,base,Generator,295 Gas,Gas,-0.0,-0.0,0.0,119.0,0
+scigrid_de,base,Generator,295 Hard Coal,Hard Coal,-0.0,-0.0,0.0,38.97,0
+scigrid_de,base,Generator,298 Gas,Gas,-0.0,-0.0,0.0,37.5,0
+scigrid_de,base,Generator,299 Hard Coal,Hard Coal,-0.0,-0.0,0.0,621.0,0
+scigrid_de,base,Generator,301 Gas,Gas,-0.0,-0.0,0.0,13.0,0
+scigrid_de,base,Generator,302 Brown Coal,Brown Coal,33.5,20.099999999999998,13.400000000000002,20.099999999999998,0
+scigrid_de,base,Generator,302 Gas,Gas,-0.0,-0.0,0.0,128.0,0
+scigrid_de,base,Generator,304 Gas,Gas,-0.0,-0.0,0.0,34.2,0
+scigrid_de,base,Generator,305 Nuclear,Nuclear,927.9137682315,393.0,534.9137682315,393.0,141.91376823149994
+scigrid_de,base,Generator,308_220kV Gas,Gas,-0.0,-0.0,0.0,27.4,0
+scigrid_de,base,Generator,308_220kV Nuclear,Nuclear,956.0209389865721,382.5,573.5209389865721,382.5,191.0209389865721
+scigrid_de,base,Generator,31 Gas,Gas,-0.0,-0.0,0.0,195.4,0
+scigrid_de,base,Generator,310 Hard Coal,Hard Coal,-0.0,700.2,700.2,700.2,0
+scigrid_de,base,Generator,313 Brown Coal,Brown Coal,350.0,525.0,175.0,525.0,0
+scigrid_de,base,Generator,316 Gas,Gas,-0.0,-0.0,0.0,75.8,0
+scigrid_de,base,Generator,320 Gas,Gas,-0.0,-0.0,0.0,9.8,0
+scigrid_de,base,Generator,321 Gas,Gas,-0.0,-0.0,0.0,0.2,0
+scigrid_de,base,Generator,322_220kV Gas,Gas,-0.0,-0.0,0.0,85.1,0
+scigrid_de,base,Generator,323 Gas,Gas,-0.0,-0.0,0.0,12.9,0
+scigrid_de,base,Generator,326 Gas,Gas,-0.0,-0.0,0.0,319.8,0
+scigrid_de,base,Generator,327 Gas,Gas,-0.0,-0.0,0.0,26.9,0
+scigrid_de,base,Generator,32_220kV Gas,Gas,-0.0,-0.0,0.0,109.1,0
+scigrid_de,base,Generator,33 Gas,Gas,-0.0,-0.0,0.0,31.8,0
+scigrid_de,base,Generator,330 Nuclear,Nuclear,579.6385572317497,423.0,156.6385572317497,423.0,0
+scigrid_de,base,Generator,331 Gas,Gas,-0.0,-0.0,0.0,227.0,0
+scigrid_de,base,Generator,332_220kV Gas,Gas,-0.0,-0.0,0.0,97.9,0
+scigrid_de,base,Generator,335 Gas,Gas,-0.0,-0.0,0.0,54.0,0
+scigrid_de,base,Generator,336_220kV Gas,Gas,-0.0,-0.0,0.0,52.8,0
+scigrid_de,base,Generator,337 Gas,Gas,-0.0,-0.0,0.0,13.4,0
+scigrid_de,base,Generator,34 Hard Coal,Hard Coal,-0.0,-0.0,0.0,681.3000000000001,0
+scigrid_de,base,Generator,340 Gas,Gas,-0.0,-0.0,0.0,299.6,0
+scigrid_de,base,Generator,341 Brown Coal,Brown Coal,53.60000000000001,80.39999999999999,26.799999999999983,80.39999999999999,0
+scigrid_de,base,Generator,341 Gas,Gas,-0.0,-0.0,0.0,159.0,0
+scigrid_de,base,Generator,342 Gas,Gas,-0.0,-0.0,0.0,19.5,0
+scigrid_de,base,Generator,344 Gas,Gas,-0.0,-0.0,0.0,69.95,0
+scigrid_de,base,Generator,347 Gas,Gas,-0.0,-0.0,0.0,211.0,0
+scigrid_de,base,Generator,347 Hard Coal,Hard Coal,-0.0,-0.0,0.0,80.10000000000001,0
+scigrid_de,base,Generator,348 Gas,Gas,-0.0,-0.0,0.0,458.9,0
+scigrid_de,base,Generator,350 Gas,Gas,-0.0,-0.0,0.0,18.6,0
+scigrid_de,base,Generator,352 Hard Coal,Hard Coal,-0.0,424.8,424.8,424.8,0
+scigrid_de,base,Generator,353_220kV Gas,Gas,-0.0,-0.0,0.0,1391.0,0
+scigrid_de,base,Generator,354 Gas,Gas,-0.0,-0.0,0.0,540.5,0
+scigrid_de,base,Generator,354 Hard Coal,Hard Coal,-0.0,299.7,299.7,299.7,0
+scigrid_de,base,Generator,358 Hard Coal,Hard Coal,-0.0,-0.0,0.0,286.2,0
+scigrid_de,base,Generator,36 Gas,Gas,-0.0,-0.0,0.0,11.06,0
+scigrid_de,base,Generator,36 Hard Coal,Hard Coal,-0.0,-0.0,0.0,252.0,0
+scigrid_de,base,Generator,360_220kV Gas,Gas,-0.0,-0.0,0.0,42.0,0
+scigrid_de,base,Generator,360_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,701.1,0
+scigrid_de,base,Generator,365 Gas,Gas,-0.0,-0.0,0.0,81.8,0
+scigrid_de,base,Generator,365 Hard Coal,Hard Coal,-0.0,-0.0,0.0,619.2,0
+scigrid_de,base,Generator,367 Nuclear,Nuclear,1402.0,420.59999999999997,981.4000000000001,420.59999999999997,560.8000000000002
+scigrid_de,base,Generator,370 Brown Coal,Brown Coal,56.8,34.08,22.72,34.08,0
+scigrid_de,base,Generator,374 Gas,Gas,-0.0,-0.0,0.0,100.2,0
+scigrid_de,base,Generator,374 Hard Coal,Hard Coal,-0.0,-0.0,0.0,652.5,0
+scigrid_de,base,Generator,376 Hard Coal,Hard Coal,-0.0,-0.0,0.0,787.5,0
+scigrid_de,base,Generator,378 Gas,Gas,-0.0,-0.0,0.0,260.44,0
+scigrid_de,base,Generator,378 Hard Coal,Hard Coal,-0.0,692.1,692.1,692.1,0
+scigrid_de,base,Generator,37_220kV Gas,Gas,-0.0,-0.0,0.0,52.0,0
+scigrid_de,base,Generator,37_220kV Nuclear,Nuclear,-0.0,-0.0,0.0,408.0,0
+scigrid_de,base,Generator,380 Gas,Gas,-0.0,-0.0,0.0,250.0,0
+scigrid_de,base,Generator,382_220kV Gas,Gas,-0.0,-0.0,0.0,122.0,0
+scigrid_de,base,Generator,385_220kV Gas,Gas,-0.0,-0.0,0.0,58.4,0
+scigrid_de,base,Generator,385_220kV Hard Coal,Hard Coal,-0.0,22.32,22.32,22.32,0
+scigrid_de,base,Generator,386 Gas,Gas,-0.0,-0.0,0.0,23.0,0
+scigrid_de,base,Generator,39 Gas,Gas,-0.0,-0.0,0.0,2299.3,0
+scigrid_de,base,Generator,390 Gas,Gas,-0.0,-0.0,0.0,1001.3,0
+scigrid_de,base,Generator,390 Hard Coal,Hard Coal,-0.0,15.659999999999998,15.659999999999998,15.659999999999998,0
+scigrid_de,base,Generator,394 Gas,Gas,-0.0,-0.0,0.0,26.5,0
+scigrid_de,base,Generator,395 Gas,Gas,-0.0,-0.0,0.0,490.0,0
+scigrid_de,base,Generator,396 Nuclear,Nuclear,2572.0,771.6,1800.4,771.6,1028.8000000000002
+scigrid_de,base,Generator,399 Gas,Gas,-0.0,-0.0,0.0,35.1,0
+scigrid_de,base,Generator,401 Gas,Gas,-0.0,-0.0,0.0,31.0,0
+scigrid_de,base,Generator,405 Gas,Gas,-0.0,-0.0,0.0,56.0,0
+scigrid_de,base,Generator,409 Gas,Gas,-0.0,-0.0,0.0,8.5,0
+scigrid_de,base,Generator,409 Hard Coal,Hard Coal,-0.0,101.34,101.34,101.34,0
+scigrid_de,base,Generator,414 Gas,Gas,-0.0,-0.0,0.0,193.7,0
+scigrid_de,base,Generator,422 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,base,Generator,426 Gas,Gas,-0.0,-0.0,0.0,32.4,0
+scigrid_de,base,Generator,428 Brown Coal,Brown Coal,-0.0,-0.0,0.0,44.4,0
+scigrid_de,base,Generator,429 Gas,Gas,-0.0,-0.0,0.0,112.1,0
+scigrid_de,base,Generator,429 Hard Coal,Hard Coal,-0.0,-0.0,0.0,10.8,0
+scigrid_de,base,Generator,43 Gas,Gas,-0.0,-0.0,0.0,196.0,0
+scigrid_de,base,Generator,430 Brown Coal,Brown Coal,38.5,23.099999999999998,15.400000000000002,23.099999999999998,0
+scigrid_de,base,Generator,433 Gas,Gas,-0.0,-0.0,0.0,15.6,0
+scigrid_de,base,Generator,435 Brown Coal,Brown Coal,-0.0,-0.0,0.0,98.39999999999999,0
+scigrid_de,base,Generator,439 Gas,Gas,-0.0,-0.0,0.0,11.7,0
+scigrid_de,base,Generator,441 Gas,Gas,-0.0,-0.0,0.0,182.0,0
+scigrid_de,base,Generator,441 Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,base,Generator,442 Gas,Gas,-0.0,-0.0,0.0,26.5,0
+scigrid_de,base,Generator,444 Gas,Gas,-0.0,-0.0,0.0,430.0,0
+scigrid_de,base,Generator,446 Gas,Gas,-0.0,-0.0,0.0,14.7,0
+scigrid_de,base,Generator,447 Gas,Gas,-0.0,-0.0,0.0,75.0,0
+scigrid_de,base,Generator,45 Gas,Gas,-0.0,-0.0,0.0,296.0,0
+scigrid_de,base,Generator,455 Gas,Gas,-0.0,-0.0,0.0,16.9,0
+scigrid_de,base,Generator,463 Gas,Gas,-0.0,-0.0,0.0,25.8,0
+scigrid_de,base,Generator,464 Gas,Gas,-0.0,-0.0,0.0,51.9,0
+scigrid_de,base,Generator,465 Gas,Gas,-0.0,-0.0,0.0,35.0,0
+scigrid_de,base,Generator,468 Gas,Gas,-0.0,-0.0,0.0,17.5,0
+scigrid_de,base,Generator,468 Hard Coal,Hard Coal,-0.0,-0.0,0.0,71.10000000000001,0
+scigrid_de,base,Generator,47 Gas,Gas,-0.0,-0.0,0.0,444.0,0
+scigrid_de,base,Generator,474 Gas,Gas,-0.0,-0.0,0.0,390.0,0
+scigrid_de,base,Generator,478 Gas,Gas,-0.0,-0.0,0.0,95.0,0
+scigrid_de,base,Generator,484 Gas,Gas,-0.0,-0.0,0.0,65.0,0
+scigrid_de,base,Generator,486 Hard Coal,Hard Coal,-0.0,124.65,124.65,124.65,0
+scigrid_de,base,Generator,487 Brown Coal,Brown Coal,653.382950379768,525.0,128.38295037976798,525.0,0
+scigrid_de,base,Generator,49 Brown Coal,Brown Coal,-0.0,-0.0,0.0,211.2,0
+scigrid_de,base,Generator,49 Hard Coal,Hard Coal,-0.0,-0.0,0.0,59.4,0
+scigrid_de,base,Generator,492 Hard Coal,Hard Coal,-0.0,48.6,48.6,48.6,0
+scigrid_de,base,Generator,495 Hard Coal,Hard Coal,-0.0,-0.0,0.0,132.3,0
+scigrid_de,base,Generator,52_220kV Gas,Gas,-0.0,-0.0,0.0,390.0,0
+scigrid_de,base,Generator,52_220kV Hard Coal,Hard Coal,-0.0,286.48405863999807,286.48405863999807,1212.3,0
+scigrid_de,base,Generator,56_220kV Gas,Gas,-0.0,-0.0,0.0,11.7,0
+scigrid_de,base,Generator,58 Gas,Gas,-0.0,-0.0,0.0,52.5,0
+scigrid_de,base,Generator,58 Hard Coal,Hard Coal,-0.0,-0.0,0.0,24.21,0
+scigrid_de,base,Generator,59 Hard Coal,Hard Coal,-0.0,-0.0,0.0,291.6,0
+scigrid_de,base,Generator,61_220kV Gas,Gas,-0.0,-0.0,0.0,334.0,0
+scigrid_de,base,Generator,61_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,315.0,0
+scigrid_de,base,Generator,62 Hard Coal,Hard Coal,-0.0,-0.0,0.0,107.10000000000001,0
+scigrid_de,base,Generator,63 Brown Coal,Brown Coal,465.0,279.0,186.0,279.0,0
+scigrid_de,base,Generator,67 Gas,Gas,-0.0,-0.0,0.0,14.8,0
+scigrid_de,base,Generator,67 Hard Coal,Hard Coal,-0.0,-0.0,0.0,270.0,0
+scigrid_de,base,Generator,69_220kV Gas,Gas,-0.0,-0.0,0.0,11.5,0
+scigrid_de,base,Generator,70 Gas,Gas,-0.0,-0.0,0.0,423.0,0
+scigrid_de,base,Generator,71 Brown Coal,Brown Coal,-0.0,-0.0,0.0,29.4,0
+scigrid_de,base,Generator,71 Gas,Gas,-0.0,-0.0,0.0,161.1,0
+scigrid_de,base,Generator,72 Brown Coal,Brown Coal,-0.0,-0.0,0.0,540.0,0
+scigrid_de,base,Generator,72 Gas,Gas,-0.0,-0.0,0.0,151.0,0
+scigrid_de,base,Generator,74_220kV Gas,Gas,-0.0,-0.0,0.0,122.0,0
+scigrid_de,base,Generator,75 Brown Coal,Brown Coal,-0.0,-0.0,0.0,29.4,0
+scigrid_de,base,Generator,77 Gas,Gas,-0.0,-0.0,0.0,5.3,0
+scigrid_de,base,Generator,79 Brown Coal,Brown Coal,-0.0,-0.0,0.0,450.0,0
+scigrid_de,base,Generator,81 Brown Coal,Brown Coal,-0.0,-0.0,0.0,1701.0,0
+scigrid_de,base,Generator,83 Brown Coal,Brown Coal,-0.0,-0.0,0.0,450.0,0
+scigrid_de,base,Generator,84 Hard Coal,Hard Coal,-0.0,-0.0,0.0,290.7,0
+scigrid_de,base,Generator,87_220kV Gas,Gas,-0.0,-0.0,0.0,138.7,0
+scigrid_de,base,Generator,87_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,158.31,0
+scigrid_de,base,Generator,88 Gas,Gas,-0.0,-0.0,0.0,39.8,0
+scigrid_de,base,Generator,92 Gas,Gas,-0.0,-0.0,0.0,66.0,0
+scigrid_de,base,Generator,95_220kV Gas,Gas,-0.0,-0.0,0.0,24.3,0
+scigrid_de,base,Generator,99_220kV Gas,Gas,-0.0,-0.0,0.0,113.6,0
+scigrid_de,base,Generator,99_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,590.0400000000001,0
+scigrid_de,fix,Generator,1 Gas,Gas,-0.0,-0.0,0.0,121.0,0
+scigrid_de,fix,Generator,1 Hard Coal,Hard Coal,-0.0,-0.0,0.0,244.8,0
+scigrid_de,fix,Generator,102 Gas,Gas,-0.0,-0.0,0.0,67.9,0
+scigrid_de,fix,Generator,111 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,fix,Generator,112 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,fix,Generator,114 Hard Coal,Hard Coal,-0.0,-0.0,0.0,17.1,0
+scigrid_de,fix,Generator,115 Brown Coal,Brown Coal,-0.0,311.39534007501754,311.39534007501754,2838.0,0
+scigrid_de,fix,Generator,116 Gas,Gas,-0.0,-0.0,0.0,543.3,0
+scigrid_de,fix,Generator,118 Gas,Gas,-0.0,-0.0,0.0,95.0,0
+scigrid_de,fix,Generator,119 Brown Coal,Brown Coal,9.3,9.3,0.0,5.58,0
+scigrid_de,fix,Generator,119 Gas,Gas,-0.0,-0.0,0.0,16.9,0
+scigrid_de,fix,Generator,119 Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,fix,Generator,121 Brown Coal,Brown Coal,24.6,24.6,0.0,14.76,0
+scigrid_de,fix,Generator,123_220kV Brown Coal,Brown Coal,1840.0672526363833,2020.58682902181,180.51957638542672,2073.0,0
+scigrid_de,fix,Generator,123_220kV Gas,Gas,-0.0,-0.0,0.0,96.5,0
+scigrid_de,fix,Generator,126 Gas,Gas,-0.0,-0.0,0.0,2.0,0
+scigrid_de,fix,Generator,127 Brown Coal,Brown Coal,1800.0,1800.0,0.0,1080.0,0
+scigrid_de,fix,Generator,129_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,fix,Generator,12_220kV Gas,Gas,-0.0,-0.0,0.0,150.0,0
+scigrid_de,fix,Generator,130 Hard Coal,Hard Coal,-0.0,-0.0,0.0,76.5,0
+scigrid_de,fix,Generator,131 Gas,Gas,-0.0,-0.0,0.0,586.3,0
+scigrid_de,fix,Generator,133 Brown Coal,Brown Coal,137.0,137.0,0.0,82.2,0
+scigrid_de,fix,Generator,134 Brown Coal,Brown Coal,118.0,118.0,0.0,70.8,0
+scigrid_de,fix,Generator,136 Gas,Gas,-0.0,-0.0,0.0,838.0,0
+scigrid_de,fix,Generator,136 Hard Coal,Hard Coal,-0.0,-0.0,0.0,688.5,0
+scigrid_de,fix,Generator,137 Gas,Gas,-0.0,-0.0,0.0,11.4,0
+scigrid_de,fix,Generator,139 Hard Coal,Hard Coal,-0.0,-0.0,0.0,684.0,0
+scigrid_de,fix,Generator,140 Gas,Gas,-0.0,-0.0,0.0,11.1,0
+scigrid_de,fix,Generator,141 Gas,Gas,-0.0,-0.0,0.0,64.7,0
+scigrid_de,fix,Generator,142 Gas,Gas,-0.0,-0.0,0.0,9.8,0
+scigrid_de,fix,Generator,142 Hard Coal,Hard Coal,-0.0,-0.0,0.0,404.1,0
+scigrid_de,fix,Generator,145 Brown Coal,Brown Coal,75.3,75.3,0.0,45.18,0
+scigrid_de,fix,Generator,145 Gas,Gas,-0.0,-0.0,0.0,536.5,0
+scigrid_de,fix,Generator,146 Gas,Gas,-0.0,-0.0,0.0,84.0,0
+scigrid_de,fix,Generator,147 Gas,Gas,-0.0,-0.0,0.0,230.0,0
+scigrid_de,fix,Generator,148 Gas,Gas,-0.0,-0.0,0.0,10.2,0
+scigrid_de,fix,Generator,150 Gas,Gas,-0.0,-0.0,0.0,15.8,0
+scigrid_de,fix,Generator,156_220kV Brown Coal,Brown Coal,28.9,28.9,0.0,17.34,0
+scigrid_de,fix,Generator,157_220kV Brown Coal,Brown Coal,-0.0,-0.0,0.0,514.1999999999999,0
+scigrid_de,fix,Generator,157_220kV Gas,Gas,-0.0,-0.0,0.0,22.0,0
+scigrid_de,fix,Generator,16 Gas,Gas,-0.0,-0.0,0.0,11.4,0
+scigrid_de,fix,Generator,160_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,92.7,0
+scigrid_de,fix,Generator,161 Gas,Gas,-0.0,-0.0,0.0,58.58,0
+scigrid_de,fix,Generator,166 Gas,Gas,-0.0,-0.0,0.0,333.6,0
+scigrid_de,fix,Generator,166 Hard Coal,Hard Coal,-0.0,-0.0,0.0,1192.05,0
+scigrid_de,fix,Generator,167 Gas,Gas,-0.0,-0.0,0.0,26.0,0
+scigrid_de,fix,Generator,169 Gas,Gas,-0.0,-0.0,0.0,33.7,0
+scigrid_de,fix,Generator,170 Gas,Gas,-0.0,-0.0,0.0,23.1,0
+scigrid_de,fix,Generator,174 Gas,Gas,-0.0,-0.0,0.0,24.5,0
+scigrid_de,fix,Generator,175 Hard Coal,Hard Coal,-0.0,-0.0,0.0,85.5,0
+scigrid_de,fix,Generator,176 Gas,Gas,-0.0,-0.0,0.0,3.3,0
+scigrid_de,fix,Generator,178 Gas,Gas,-0.0,-0.0,0.0,9.2,0
+scigrid_de,fix,Generator,180 Gas,Gas,-0.0,-0.0,0.0,25.4,0
+scigrid_de,fix,Generator,183 Gas,Gas,-0.0,-0.0,0.0,22.5,0
+scigrid_de,fix,Generator,183 Hard Coal,Hard Coal,-0.0,-0.0,0.0,689.4,0
+scigrid_de,fix,Generator,184_220kV Gas,Gas,-0.0,-0.0,0.0,22.3,0
+scigrid_de,fix,Generator,188 Gas,Gas,-0.0,-0.0,0.0,274.0,0
+scigrid_de,fix,Generator,18_220kV Gas,Gas,-0.0,-0.0,0.0,52.8,0
+scigrid_de,fix,Generator,19 Gas,Gas,-0.0,-0.0,0.0,10.6,0
+scigrid_de,fix,Generator,19 Hard Coal,Hard Coal,-0.0,-0.0,0.0,333.0,0
+scigrid_de,fix,Generator,190 Gas,Gas,-0.0,-0.0,0.0,13.4,0
+scigrid_de,fix,Generator,194 Hard Coal,Hard Coal,-0.0,-0.0,0.0,915.3000000000001,0
+scigrid_de,fix,Generator,196 Hard Coal,Hard Coal,-0.0,-0.0,0.0,625.5,0
+scigrid_de,fix,Generator,198 Gas,Gas,-0.0,-0.0,0.0,15.0,0
+scigrid_de,fix,Generator,200 Brown Coal,Brown Coal,11.0,-0.0,11.0,16.5,0
+scigrid_de,fix,Generator,200 Gas,Gas,-0.0,-0.0,0.0,7.4,0
+scigrid_de,fix,Generator,201_220kV Gas,Gas,-0.0,-0.0,0.0,58.1,0
+scigrid_de,fix,Generator,202 Gas,Gas,-0.0,-0.0,0.0,1870.1,0
+scigrid_de,fix,Generator,202 Nuclear,Nuclear,225.7230295038126,-0.0,225.7230295038126,398.7,0
+scigrid_de,fix,Generator,203 Gas,Gas,-0.0,-0.0,0.0,20.5,0
+scigrid_de,fix,Generator,204 Hard Coal,Hard Coal,-0.0,-0.0,0.0,279.0,0
+scigrid_de,fix,Generator,205 Gas,Gas,-0.0,-0.0,0.0,417.0,0
+scigrid_de,fix,Generator,209 Hard Coal,Hard Coal,-0.0,-0.0,0.0,23.400000000000002,0
+scigrid_de,fix,Generator,21 Gas,Gas,-0.0,-0.0,0.0,127.0,0
+scigrid_de,fix,Generator,21 Hard Coal,Hard Coal,-0.0,-0.0,0.0,174.6,0
+scigrid_de,fix,Generator,211 Hard Coal,Hard Coal,-0.0,-0.0,0.0,648.9,0
+scigrid_de,fix,Generator,213 Gas,Gas,-0.0,-0.0,0.0,104.6,0
+scigrid_de,fix,Generator,214 Gas,Gas,-0.0,-0.0,0.0,27.0,0
+scigrid_de,fix,Generator,215 Gas,Gas,-0.0,-0.0,0.0,47.2,0
+scigrid_de,fix,Generator,217 Gas,Gas,-0.0,-0.0,0.0,108.0,0
+scigrid_de,fix,Generator,217 Hard Coal,Hard Coal,-0.0,-0.0,0.0,457.2,0
+scigrid_de,fix,Generator,219 Gas,Gas,-0.0,-0.0,0.0,254.5,0
+scigrid_de,fix,Generator,222 Gas,Gas,-0.0,-0.0,0.0,99.0,0
+scigrid_de,fix,Generator,223 Gas,Gas,-0.0,-0.0,0.0,87.0,0
+scigrid_de,fix,Generator,225 Gas,Gas,-0.0,-0.0,0.0,11.6,0
+scigrid_de,fix,Generator,225 Hard Coal,Hard Coal,-0.0,-0.0,0.0,12.06,0
+scigrid_de,fix,Generator,226 Gas,Gas,-0.0,-0.0,0.0,20.0,0
+scigrid_de,fix,Generator,229 Gas,Gas,-0.0,-0.0,0.0,24.5,0
+scigrid_de,fix,Generator,229 Hard Coal,Hard Coal,-0.0,-0.0,0.0,1762.2,0
+scigrid_de,fix,Generator,233_220kV Gas,Gas,-0.0,-0.0,0.0,4.0,0
+scigrid_de,fix,Generator,233_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,18.63,0
+scigrid_de,fix,Generator,239 Gas,Gas,-0.0,-0.0,0.0,800.0,0
+scigrid_de,fix,Generator,240 Gas,Gas,-0.0,-0.0,0.0,126.0,0
+scigrid_de,fix,Generator,245 Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,fix,Generator,246 Hard Coal,Hard Coal,-0.0,-0.0,0.0,459.0,0
+scigrid_de,fix,Generator,248_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,805.5,0
+scigrid_de,fix,Generator,254 Gas,Gas,-0.0,-0.0,0.0,10.7,0
+scigrid_de,fix,Generator,258 Gas,Gas,-0.0,-0.0,0.0,32.0,0
+scigrid_de,fix,Generator,260 Hard Coal,Hard Coal,-0.0,-0.0,0.0,124.65,0
+scigrid_de,fix,Generator,266 Gas,Gas,-0.0,-0.0,0.0,59.9,0
+scigrid_de,fix,Generator,26_220kV Nuclear,Nuclear,-0.0,-0.0,0.0,423.0,0
+scigrid_de,fix,Generator,270 Gas,Gas,-0.0,-0.0,0.0,50.0,0
+scigrid_de,fix,Generator,275 Gas,Gas,-0.0,-0.0,0.0,42.0,0
+scigrid_de,fix,Generator,276 Hard Coal,Hard Coal,-0.0,-0.0,0.0,99.0,0
+scigrid_de,fix,Generator,279_220kV Brown Coal,Brown Coal,-0.0,-0.0,0.0,54.48,0
+scigrid_de,fix,Generator,28 Hard Coal,Hard Coal,-0.0,-0.0,0.0,234.0,0
+scigrid_de,fix,Generator,281_220kV Gas,Gas,-0.0,-0.0,0.0,74.0,0
+scigrid_de,fix,Generator,285 Gas,Gas,-0.0,-0.0,0.0,18.1,0
+scigrid_de,fix,Generator,287 Gas,Gas,-0.0,-0.0,0.0,64.0,0
+scigrid_de,fix,Generator,288 Hard Coal,Hard Coal,-0.0,-0.0,0.0,16.650000000000002,0
+scigrid_de,fix,Generator,289 Gas,Gas,-0.0,-0.0,0.0,33.4,0
+scigrid_de,fix,Generator,289 Hard Coal,Hard Coal,-0.0,-0.0,0.0,714.6,0
+scigrid_de,fix,Generator,291 Brown Coal,Brown Coal,-0.0,-0.0,0.0,663.0,0
+scigrid_de,fix,Generator,292_220kV Brown Coal,Brown Coal,-0.0,-0.0,0.0,12.18,0
+scigrid_de,fix,Generator,292_220kV Gas,Gas,-0.0,-0.0,0.0,216.0,0
+scigrid_de,fix,Generator,294 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,fix,Generator,295 Gas,Gas,-0.0,-0.0,0.0,119.0,0
+scigrid_de,fix,Generator,295 Hard Coal,Hard Coal,-0.0,-0.0,0.0,38.97,0
+scigrid_de,fix,Generator,298 Gas,Gas,-0.0,-0.0,0.0,37.5,0
+scigrid_de,fix,Generator,299 Hard Coal,Hard Coal,-0.0,-0.0,0.0,621.0,0
+scigrid_de,fix,Generator,301 Gas,Gas,-0.0,-0.0,0.0,13.0,0
+scigrid_de,fix,Generator,302 Brown Coal,Brown Coal,33.5,33.5,0.0,20.099999999999998,0
+scigrid_de,fix,Generator,302 Gas,Gas,-0.0,-0.0,0.0,128.0,0
+scigrid_de,fix,Generator,304 Gas,Gas,-0.0,-0.0,0.0,34.2,0
+scigrid_de,fix,Generator,305 Nuclear,Nuclear,927.9137682315,927.9547326093,0.040964377800037255,393.0,0
+scigrid_de,fix,Generator,308_220kV Gas,Gas,-0.0,-0.0,0.0,27.4,0
+scigrid_de,fix,Generator,308_220kV Nuclear,Nuclear,956.0209389865721,962.8001072472507,6.779168260678603,382.5,0
+scigrid_de,fix,Generator,31 Gas,Gas,-0.0,-0.0,0.0,195.4,0
+scigrid_de,fix,Generator,310 Hard Coal,Hard Coal,-0.0,-0.0,0.0,700.2,0
+scigrid_de,fix,Generator,313 Brown Coal,Brown Coal,350.0,-0.0,350.0,525.0,0
+scigrid_de,fix,Generator,316 Gas,Gas,-0.0,-0.0,0.0,75.8,0
+scigrid_de,fix,Generator,320 Gas,Gas,-0.0,-0.0,0.0,9.8,0
+scigrid_de,fix,Generator,321 Gas,Gas,-0.0,-0.0,0.0,0.2,0
+scigrid_de,fix,Generator,322_220kV Gas,Gas,-0.0,-0.0,0.0,85.1,0
+scigrid_de,fix,Generator,323 Gas,Gas,-0.0,-0.0,0.0,12.9,0
+scigrid_de,fix,Generator,326 Gas,Gas,-0.0,-0.0,0.0,319.8,0
+scigrid_de,fix,Generator,327 Gas,Gas,-0.0,-0.0,0.0,26.9,0
+scigrid_de,fix,Generator,32_220kV Gas,Gas,-0.0,-0.0,0.0,109.1,0
+scigrid_de,fix,Generator,33 Gas,Gas,-0.0,-0.0,0.0,31.8,0
+scigrid_de,fix,Generator,330 Nuclear,Nuclear,579.6385572317497,579.015685197631,0.6228720341187,423.0,0
+scigrid_de,fix,Generator,331 Gas,Gas,-0.0,-0.0,0.0,227.0,0
+scigrid_de,fix,Generator,332_220kV Gas,Gas,-0.0,-0.0,0.0,97.9,0
+scigrid_de,fix,Generator,335 Gas,Gas,-0.0,-0.0,0.0,54.0,0
+scigrid_de,fix,Generator,336_220kV Gas,Gas,-0.0,-0.0,0.0,52.8,0
+scigrid_de,fix,Generator,337 Gas,Gas,-0.0,-0.0,0.0,13.4,0
+scigrid_de,fix,Generator,34 Hard Coal,Hard Coal,-0.0,-0.0,0.0,681.3000000000001,0
+scigrid_de,fix,Generator,340 Gas,Gas,-0.0,-0.0,0.0,299.6,0
+scigrid_de,fix,Generator,341 Brown Coal,Brown Coal,53.60000000000001,-0.0,53.60000000000001,80.39999999999999,0
+scigrid_de,fix,Generator,341 Gas,Gas,-0.0,-0.0,0.0,159.0,0
+scigrid_de,fix,Generator,342 Gas,Gas,-0.0,-0.0,0.0,19.5,0
+scigrid_de,fix,Generator,344 Gas,Gas,-0.0,-0.0,0.0,69.95,0
+scigrid_de,fix,Generator,347 Gas,Gas,-0.0,-0.0,0.0,211.0,0
+scigrid_de,fix,Generator,347 Hard Coal,Hard Coal,-0.0,-0.0,0.0,80.10000000000001,0
+scigrid_de,fix,Generator,348 Gas,Gas,-0.0,-0.0,0.0,458.9,0
+scigrid_de,fix,Generator,350 Gas,Gas,-0.0,-0.0,0.0,18.6,0
+scigrid_de,fix,Generator,352 Hard Coal,Hard Coal,-0.0,-0.0,0.0,424.8,0
+scigrid_de,fix,Generator,353_220kV Gas,Gas,-0.0,-0.0,0.0,1391.0,0
+scigrid_de,fix,Generator,354 Gas,Gas,-0.0,-0.0,0.0,540.5,0
+scigrid_de,fix,Generator,354 Hard Coal,Hard Coal,-0.0,-0.0,0.0,299.7,0
+scigrid_de,fix,Generator,358 Hard Coal,Hard Coal,-0.0,-0.0,0.0,286.2,0
+scigrid_de,fix,Generator,36 Gas,Gas,-0.0,-0.0,0.0,11.06,0
+scigrid_de,fix,Generator,36 Hard Coal,Hard Coal,-0.0,-0.0,0.0,252.0,0
+scigrid_de,fix,Generator,360_220kV Gas,Gas,-0.0,-0.0,0.0,42.0,0
+scigrid_de,fix,Generator,360_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,701.1,0
+scigrid_de,fix,Generator,365 Gas,Gas,-0.0,-0.0,0.0,81.8,0
+scigrid_de,fix,Generator,365 Hard Coal,Hard Coal,-0.0,-0.0,0.0,619.2,0
+scigrid_de,fix,Generator,367 Nuclear,Nuclear,1402.0,1402.0,0.0,420.59999999999997,0
+scigrid_de,fix,Generator,370 Brown Coal,Brown Coal,56.8,56.8,0.0,34.08,0
+scigrid_de,fix,Generator,374 Gas,Gas,-0.0,-0.0,0.0,100.2,0
+scigrid_de,fix,Generator,374 Hard Coal,Hard Coal,-0.0,-0.0,0.0,652.5,0
+scigrid_de,fix,Generator,376 Hard Coal,Hard Coal,-0.0,-0.0,0.0,787.5,0
+scigrid_de,fix,Generator,378 Gas,Gas,-0.0,-0.0,0.0,260.44,0
+scigrid_de,fix,Generator,378 Hard Coal,Hard Coal,-0.0,-0.0,0.0,692.1,0
+scigrid_de,fix,Generator,37_220kV Gas,Gas,-0.0,-0.0,0.0,52.0,0
+scigrid_de,fix,Generator,37_220kV Nuclear,Nuclear,-0.0,-0.0,0.0,408.0,0
+scigrid_de,fix,Generator,380 Gas,Gas,-0.0,-0.0,0.0,250.0,0
+scigrid_de,fix,Generator,382_220kV Gas,Gas,-0.0,-0.0,0.0,122.0,0
+scigrid_de,fix,Generator,385_220kV Gas,Gas,-0.0,-0.0,0.0,58.4,0
+scigrid_de,fix,Generator,385_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,22.32,0
+scigrid_de,fix,Generator,386 Gas,Gas,-0.0,-0.0,0.0,23.0,0
+scigrid_de,fix,Generator,39 Gas,Gas,-0.0,-0.0,0.0,2299.3,0
+scigrid_de,fix,Generator,390 Gas,Gas,-0.0,-0.0,0.0,1001.3,0
+scigrid_de,fix,Generator,390 Hard Coal,Hard Coal,-0.0,-0.0,0.0,15.659999999999998,0
+scigrid_de,fix,Generator,394 Gas,Gas,-0.0,-0.0,0.0,26.5,0
+scigrid_de,fix,Generator,395 Gas,Gas,-0.0,-0.0,0.0,490.0,0
+scigrid_de,fix,Generator,396 Nuclear,Nuclear,2572.0,2572.0,0.0,771.6,0
+scigrid_de,fix,Generator,399 Gas,Gas,-0.0,-0.0,0.0,35.1,0
+scigrid_de,fix,Generator,401 Gas,Gas,-0.0,-0.0,0.0,31.0,0
+scigrid_de,fix,Generator,405 Gas,Gas,-0.0,-0.0,0.0,56.0,0
+scigrid_de,fix,Generator,409 Gas,Gas,-0.0,-0.0,0.0,8.5,0
+scigrid_de,fix,Generator,409 Hard Coal,Hard Coal,-0.0,-0.0,0.0,101.34,0
+scigrid_de,fix,Generator,414 Gas,Gas,-0.0,-0.0,0.0,193.7,0
+scigrid_de,fix,Generator,422 Gas,Gas,-0.0,-0.0,0.0,13.5,0
+scigrid_de,fix,Generator,426 Gas,Gas,-0.0,-0.0,0.0,32.4,0
+scigrid_de,fix,Generator,428 Brown Coal,Brown Coal,-0.0,-0.0,0.0,44.4,0
+scigrid_de,fix,Generator,429 Gas,Gas,-0.0,-0.0,0.0,112.1,0
+scigrid_de,fix,Generator,429 Hard Coal,Hard Coal,-0.0,-0.0,0.0,10.8,0
+scigrid_de,fix,Generator,43 Gas,Gas,-0.0,-0.0,0.0,196.0,0
+scigrid_de,fix,Generator,430 Brown Coal,Brown Coal,38.5,38.5,0.0,23.099999999999998,0
+scigrid_de,fix,Generator,433 Gas,Gas,-0.0,-0.0,0.0,15.6,0
+scigrid_de,fix,Generator,435 Brown Coal,Brown Coal,-0.0,-0.0,0.0,98.39999999999999,0
+scigrid_de,fix,Generator,439 Gas,Gas,-0.0,-0.0,0.0,11.7,0
+scigrid_de,fix,Generator,441 Gas,Gas,-0.0,-0.0,0.0,182.0,0
+scigrid_de,fix,Generator,441 Hard Coal,Hard Coal,-0.0,-0.0,0.0,55.35,0
+scigrid_de,fix,Generator,442 Gas,Gas,-0.0,-0.0,0.0,26.5,0
+scigrid_de,fix,Generator,444 Gas,Gas,-0.0,-0.0,0.0,430.0,0
+scigrid_de,fix,Generator,446 Gas,Gas,-0.0,-0.0,0.0,14.7,0
+scigrid_de,fix,Generator,447 Gas,Gas,-0.0,-0.0,0.0,75.0,0
+scigrid_de,fix,Generator,45 Gas,Gas,-0.0,-0.0,0.0,296.0,0
+scigrid_de,fix,Generator,455 Gas,Gas,-0.0,-0.0,0.0,16.9,0
+scigrid_de,fix,Generator,463 Gas,Gas,-0.0,-0.0,0.0,25.8,0
+scigrid_de,fix,Generator,464 Gas,Gas,-0.0,-0.0,0.0,51.9,0
+scigrid_de,fix,Generator,465 Gas,Gas,-0.0,-0.0,0.0,35.0,0
+scigrid_de,fix,Generator,468 Gas,Gas,-0.0,-0.0,0.0,17.5,0
+scigrid_de,fix,Generator,468 Hard Coal,Hard Coal,-0.0,-0.0,0.0,71.10000000000001,0
+scigrid_de,fix,Generator,47 Gas,Gas,-0.0,-0.0,0.0,444.0,0
+scigrid_de,fix,Generator,474 Gas,Gas,-0.0,-0.0,0.0,390.0,0
+scigrid_de,fix,Generator,478 Gas,Gas,-0.0,-0.0,0.0,95.0,0
+scigrid_de,fix,Generator,484 Gas,Gas,-0.0,-0.0,0.0,65.0,0
+scigrid_de,fix,Generator,486 Hard Coal,Hard Coal,-0.0,-0.0,0.0,124.65,0
+scigrid_de,fix,Generator,487 Brown Coal,Brown Coal,653.382950379768,653.4742293067965,0.09127892702849749,525.0,0
+scigrid_de,fix,Generator,49 Brown Coal,Brown Coal,-0.0,-0.0,0.0,211.2,0
+scigrid_de,fix,Generator,49 Hard Coal,Hard Coal,-0.0,-0.0,0.0,59.4,0
+scigrid_de,fix,Generator,492 Hard Coal,Hard Coal,-0.0,-0.0,0.0,48.6,0
+scigrid_de,fix,Generator,495 Hard Coal,Hard Coal,-0.0,-0.0,0.0,132.3,0
+scigrid_de,fix,Generator,52_220kV Gas,Gas,-0.0,-0.0,0.0,390.0,0
+scigrid_de,fix,Generator,52_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,1212.3,0
+scigrid_de,fix,Generator,56_220kV Gas,Gas,-0.0,-0.0,0.0,11.7,0
+scigrid_de,fix,Generator,58 Gas,Gas,-0.0,-0.0,0.0,52.5,0
+scigrid_de,fix,Generator,58 Hard Coal,Hard Coal,-0.0,-0.0,0.0,24.21,0
+scigrid_de,fix,Generator,59 Hard Coal,Hard Coal,-0.0,-0.0,0.0,291.6,0
+scigrid_de,fix,Generator,61_220kV Gas,Gas,-0.0,-0.0,0.0,334.0,0
+scigrid_de,fix,Generator,61_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,315.0,0
+scigrid_de,fix,Generator,62 Hard Coal,Hard Coal,-0.0,-0.0,0.0,107.10000000000001,0
+scigrid_de,fix,Generator,63 Brown Coal,Brown Coal,465.0,465.0,0.0,279.0,0
+scigrid_de,fix,Generator,67 Gas,Gas,-0.0,-0.0,0.0,14.8,0
+scigrid_de,fix,Generator,67 Hard Coal,Hard Coal,-0.0,-0.0,0.0,270.0,0
+scigrid_de,fix,Generator,69_220kV Gas,Gas,-0.0,-0.0,0.0,11.5,0
+scigrid_de,fix,Generator,70 Gas,Gas,-0.0,-0.0,0.0,423.0,0
+scigrid_de,fix,Generator,71 Brown Coal,Brown Coal,-0.0,-0.0,0.0,29.4,0
+scigrid_de,fix,Generator,71 Gas,Gas,-0.0,-0.0,0.0,161.1,0
+scigrid_de,fix,Generator,72 Brown Coal,Brown Coal,-0.0,-0.0,0.0,540.0,0
+scigrid_de,fix,Generator,72 Gas,Gas,-0.0,-0.0,0.0,151.0,0
+scigrid_de,fix,Generator,74_220kV Gas,Gas,-0.0,-0.0,0.0,122.0,0
+scigrid_de,fix,Generator,75 Brown Coal,Brown Coal,-0.0,-0.0,0.0,29.4,0
+scigrid_de,fix,Generator,77 Gas,Gas,-0.0,-0.0,0.0,5.3,0
+scigrid_de,fix,Generator,79 Brown Coal,Brown Coal,-0.0,-0.0,0.0,450.0,0
+scigrid_de,fix,Generator,81 Brown Coal,Brown Coal,-0.0,-0.0,0.0,1701.0,0
+scigrid_de,fix,Generator,83 Brown Coal,Brown Coal,-0.0,-0.0,0.0,450.0,0
+scigrid_de,fix,Generator,84 Hard Coal,Hard Coal,-0.0,-0.0,0.0,290.7,0
+scigrid_de,fix,Generator,87_220kV Gas,Gas,-0.0,-0.0,0.0,138.7,0
+scigrid_de,fix,Generator,87_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,158.31,0
+scigrid_de,fix,Generator,88 Gas,Gas,-0.0,-0.0,0.0,39.8,0
+scigrid_de,fix,Generator,92 Gas,Gas,-0.0,-0.0,0.0,66.0,0
+scigrid_de,fix,Generator,95_220kV Gas,Gas,-0.0,-0.0,0.0,24.3,0
+scigrid_de,fix,Generator,99_220kV Gas,Gas,-0.0,-0.0,0.0,113.6,0
+scigrid_de,fix,Generator,99_220kV Hard Coal,Hard Coal,-0.0,-0.0,0.0,590.0400000000001,0
+british_isles_grid,base,Generator,GB relation/13110368-275 CCGT,CCGT,-0.0,-0.0,0.0,42.0,0
+british_isles_grid,base,Generator,GB relation/19169705-400 CCGT,CCGT,-0.0,-0.0,0.0,384.0,0
+british_isles_grid,base,Generator,GB relation/19169705-400 nuclear,nuclear,-0.0,-0.0,0.0,783.0,0
+british_isles_grid,base,Generator,GB relation/19897532-275 CCGT,CCGT,-0.0,-0.0,0.0,850.0,0
+british_isles_grid,base,Generator,GB relation/21607281-275 CCGT,CCGT,-0.0,-0.0,0.0,51.0,0
+british_isles_grid,base,Generator,GB relation/7879831-275 CCGT,CCGT,-0.0,-0.0,0.0,40.0,0
+british_isles_grid,base,Generator,GB relation/7879831-400 CCGT,CCGT,-0.0,-0.0,0.0,2350.0,0
+british_isles_grid,base,Generator,GB relation/7881280-400 CCGT,CCGT,-0.0,-0.0,0.0,1658.0,0
+british_isles_grid,base,Generator,GB relation/7894975-400 CCGT,CCGT,-0.0,-0.0,0.0,40.5,0
+british_isles_grid,base,Generator,GB relation/8824342-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,base,Generator,GB relation/9409219-400 CCGT,CCGT,-0.0,-0.0,0.0,265.0,0
+british_isles_grid,base,Generator,GB relation/9572254-400 CCGT,CCGT,-0.0,-0.0,0.0,140.0,0
+british_isles_grid,base,Generator,GB virtual_relation/8767013:0-400 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,base,Generator,GB virtual_way/100773227:1-400 CCGT,CCGT,-0.0,-0.0,0.0,800.0,0
+british_isles_grid,base,Generator,GB virtual_way/101080881:1-400 CCGT,CCGT,-0.0,-0.0,0.0,1264.0,0
+british_isles_grid,base,Generator,GB virtual_way/123620633:0-275 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,base,Generator,GB virtual_way/22978843:a:1-400 CCGT,CCGT,-0.0,-0.0,0.0,940.0,0
+british_isles_grid,base,Generator,GB virtual_way/23004415:0-400 CCGT,CCGT,-0.0,-0.0,0.0,24.0,0
+british_isles_grid,base,Generator,GB virtual_way/25422088:1-400 CCGT,CCGT,-0.0,-0.0,0.0,77.0,0
+british_isles_grid,base,Generator,GB virtual_way/25510979:1-400 CCGT,CCGT,-0.0,-0.0,0.0,1390.0,0
+british_isles_grid,base,Generator,GB virtual_way/42436888:a:0-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,base,Generator,GB virtual_way/45083560:1-400 CCGT,CCGT,-0.0,-0.0,0.0,58.0,0
+british_isles_grid,base,Generator,GB virtual_way/55125495:0-400 CCGT,CCGT,-0.0,-0.0,0.0,60.0,0
+british_isles_grid,base,Generator,GB virtual_way/94007288:1-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB virtual_way/97363681:0-275 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB way/102549055-275 CCGT,CCGT,-0.0,-0.0,0.0,19.0,0
+british_isles_grid,base,Generator,GB way/1133157406-400 CCGT,CCGT,-0.0,-0.0,0.0,350.0,0
+british_isles_grid,base,Generator,GB way/1185265742 CCGT,CCGT,-0.0,-0.0,0.0,88.8,0
+british_isles_grid,base,Generator,GB way/121820285-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,base,Generator,GB way/127184694-400 CCGT,CCGT,-0.0,-0.0,0.0,8.0,0
+british_isles_grid,base,Generator,GB way/1297690788-275 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,base,Generator,GB way/133323988-400 CCGT,CCGT,-0.0,-0.0,0.0,1180.0,0
+british_isles_grid,base,Generator,GB way/135693940-275 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB way/137050527-275 CCGT,CCGT,-0.0,-0.0,0.0,720.0,0
+british_isles_grid,base,Generator,GB way/1386143667-400 CCGT,CCGT,-0.0,-0.0,0.0,420.0,0
+british_isles_grid,base,Generator,GB way/1386143667-400 nuclear,nuclear,-0.0,-0.0,0.0,375.0,0
+british_isles_grid,base,Generator,GB way/1395117766-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB way/143398451-400 CCGT,CCGT,-0.0,-0.0,0.0,40.7,0
+british_isles_grid,base,Generator,GB way/143783006-400 CCGT,CCGT,-0.0,-0.0,0.0,2120.0,0
+british_isles_grid,base,Generator,GB way/1468976756-400 CCGT,CCGT,-0.0,-0.0,0.0,1360.0,0
+british_isles_grid,base,Generator,GB way/1484569034-400 CCGT,CCGT,-0.0,-0.0,0.0,715.0,0
+british_isles_grid,base,Generator,GB way/1509150896-400 CCGT,CCGT,-0.0,-0.0,0.0,1380.0,0
+british_isles_grid,base,Generator,GB way/160173034-400 CCGT,CCGT,-0.0,-0.0,0.0,9.0,0
+british_isles_grid,base,Generator,GB way/160580052-400 CCGT,CCGT,-0.0,-0.0,0.0,96.0,0
+british_isles_grid,base,Generator,GB way/20851038-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,base,Generator,GB way/227495569-275 CCGT,CCGT,-0.0,-0.0,0.0,120.0,0
+british_isles_grid,base,Generator,GB way/230134599-275 CCGT,CCGT,-0.0,-0.0,0.0,415.5,0
+british_isles_grid,base,Generator,GB way/23164256-275 CCGT,CCGT,-0.0,-0.0,0.0,810.0,0
+british_isles_grid,base,Generator,GB way/23228569-275 CCGT,CCGT,-0.0,-0.0,0.0,408.0,0
+british_isles_grid,base,Generator,GB way/23299362-400 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,base,Generator,GB way/23494515-275 CCGT,CCGT,-0.0,-0.0,0.0,130.0,0
+british_isles_grid,base,Generator,GB way/25492769-275 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,base,Generator,GB way/25935453-400 CCGT,CCGT,-0.0,-0.0,0.0,93.0,0
+british_isles_grid,base,Generator,GB way/26678829-400 CCGT,CCGT,-0.0,-0.0,0.0,91.0,0
+british_isles_grid,base,Generator,GB way/292470578-400 CCGT,CCGT,-0.0,-0.0,0.0,10.1,0
+british_isles_grid,base,Generator,GB way/292471784-400 CCGT,CCGT,-0.0,-0.0,0.0,1258.0,0
+british_isles_grid,base,Generator,GB way/295657862-275 CCGT,CCGT,-0.0,-0.0,0.0,572.0,0
+british_isles_grid,base,Generator,GB way/311840838-275 CCGT,CCGT,-0.0,-0.0,0.0,55.0,0
+british_isles_grid,base,Generator,GB way/311840838-275 nuclear,nuclear,-0.0,-0.0,0.0,393.0,0
+british_isles_grid,base,Generator,GB way/314338790-400 CCGT,CCGT,-0.0,-0.0,0.0,445.0,0
+british_isles_grid,base,Generator,GB way/315213320-275 CCGT,CCGT,-0.0,-0.0,0.0,128.0,0
+british_isles_grid,base,Generator,GB way/32796576-400 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,base,Generator,GB way/339008021-275 CCGT,CCGT,-0.0,-0.0,0.0,824.0,0
+british_isles_grid,base,Generator,GB way/33917128-400 CCGT,CCGT,-0.0,-0.0,0.0,1271.5,0
+british_isles_grid,base,Generator,GB way/375626500-400 CCGT,CCGT,-0.0,-0.0,0.0,16.0,0
+british_isles_grid,base,Generator,GB way/43303585-275 CCGT,CCGT,-0.0,-0.0,0.0,28.0,0
+british_isles_grid,base,Generator,GB way/43303585-400 CCGT,CCGT,-0.0,-0.0,0.0,150.8,0
+british_isles_grid,base,Generator,GB way/4715504-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,base,Generator,GB way/49922626-400 CCGT,CCGT,-0.0,-0.0,0.0,45.0,0
+british_isles_grid,base,Generator,GB way/536905500-400 CCGT,CCGT,-0.0,-0.0,0.0,515.0,0
+british_isles_grid,base,Generator,GB way/552551706-275 CCGT,CCGT,-0.0,-0.0,0.0,1085.5,0
+british_isles_grid,base,Generator,GB way/59736773-275 CCGT,CCGT,-0.0,-0.0,0.0,20.7,0
+british_isles_grid,base,Generator,GB way/635829123-400 CCGT,CCGT,-0.0,-0.0,0.0,1259.0,0
+british_isles_grid,base,Generator,GB way/677845115-400 CCGT,CCGT,-0.0,-0.0,0.0,905.0,0
+british_isles_grid,base,Generator,GB way/701436399-400 CCGT,CCGT,-0.0,-0.0,0.0,2329.0,0
+british_isles_grid,base,Generator,GB way/76468460-275 CCGT,CCGT,-0.0,-0.0,0.0,167.5,0
+british_isles_grid,base,Generator,GB way/81098733-275 CCGT,CCGT,-0.0,-0.0,0.0,20.5,0
+british_isles_grid,base,Generator,GB way/814351697-400 CCGT,CCGT,-0.0,-0.0,0.0,805.0,0
+british_isles_grid,base,Generator,GB way/87207123-400 CCGT,CCGT,-0.0,-0.0,0.0,34.2,0
+british_isles_grid,base,Generator,GB way/88389243-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,base,Generator,GB way/89038614-400 CCGT,CCGT,-0.0,-0.0,0.0,735.0,0
+british_isles_grid,base,Generator,GB way/91003253-400 CCGT,CCGT,-0.0,-0.0,0.0,1772.0,0
+british_isles_grid,base,Generator,GB way/91010711-400 CCGT,CCGT,-0.0,-0.0,0.0,115.0,0
+british_isles_grid,base,Generator,GB way/91056548-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB way/91082448-400 CCGT,CCGT,-0.0,-0.0,0.0,420.0,0
+british_isles_grid,base,Generator,GB way/92221420-275 CCGT,CCGT,-0.0,-0.0,0.0,8.0,0
+british_isles_grid,base,Generator,GB way/92419253-400 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,base,Generator,GB way/96067520-275 CCGT,CCGT,-0.0,-0.0,0.0,18.0,0
+british_isles_grid,base,Generator,GB way/96107758-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,base,Generator,GB way/97551518-400 nuclear,nuclear,-0.0,-0.0,0.0,409.2,0
+british_isles_grid,base,Generator,IE virtual_relation/4872296:a:1-220 CCGT,CCGT,-0.0,-0.0,0.0,2179.5,0
+british_isles_grid,base,Generator,IE way/1154822210-220 CCGT,CCGT,-0.0,-0.0,0.0,460.0,0
+british_isles_grid,base,Generator,IE way/194614470-220 CCGT,CCGT,-0.0,-0.0,0.0,404.0,0
+british_isles_grid,base,Generator,IE way/197846408-220 lignite,lignite,-0.0,-0.0,0.0,81.0,0
+british_isles_grid,base,Generator,IE way/207331199-220 CCGT,CCGT,-0.0,-0.0,0.0,170.0,0
+british_isles_grid,base,Generator,IE way/207339053-220 coal,coal,-0.0,-0.0,0.0,823.5,0
+british_isles_grid,base,Generator,IE way/79803767-220 CCGT,CCGT,-0.0,-0.0,0.0,445.0,0
+british_isles_grid,base,Generator,IE way/88144450-220 CCGT,CCGT,-0.0,-0.0,0.0,417.4,0
+british_isles_grid,base,Generator,IE way/88462768-220 CCGT,CCGT,-0.0,-0.0,0.0,430.59999999999997,0
+british_isles_grid,base,Link,relation/8184641-200-DC,DC,-83.22320735475972,-72.54937688514161,10.67383046961811,300.0,0
+british_isles_grid,fix,Generator,GB relation/13110368-275 CCGT,CCGT,-0.0,-0.0,0.0,42.0,0
+british_isles_grid,fix,Generator,GB relation/19169705-400 CCGT,CCGT,-0.0,-0.0,0.0,384.0,0
+british_isles_grid,fix,Generator,GB relation/19169705-400 nuclear,nuclear,-0.0,-0.0,0.0,783.0,0
+british_isles_grid,fix,Generator,GB relation/19897532-275 CCGT,CCGT,-0.0,-0.0,0.0,850.0,0
+british_isles_grid,fix,Generator,GB relation/21607281-275 CCGT,CCGT,-0.0,-0.0,0.0,51.0,0
+british_isles_grid,fix,Generator,GB relation/7879831-275 CCGT,CCGT,-0.0,-0.0,0.0,40.0,0
+british_isles_grid,fix,Generator,GB relation/7879831-400 CCGT,CCGT,-0.0,-0.0,0.0,2350.0,0
+british_isles_grid,fix,Generator,GB relation/7881280-400 CCGT,CCGT,-0.0,-0.0,0.0,1658.0,0
+british_isles_grid,fix,Generator,GB relation/7894975-400 CCGT,CCGT,-0.0,-0.0,0.0,40.5,0
+british_isles_grid,fix,Generator,GB relation/8824342-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,fix,Generator,GB relation/9409219-400 CCGT,CCGT,-0.0,-0.0,0.0,265.0,0
+british_isles_grid,fix,Generator,GB relation/9572254-400 CCGT,CCGT,-0.0,-0.0,0.0,140.0,0
+british_isles_grid,fix,Generator,GB virtual_relation/8767013:0-400 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,fix,Generator,GB virtual_way/100773227:1-400 CCGT,CCGT,-0.0,-0.0,0.0,800.0,0
+british_isles_grid,fix,Generator,GB virtual_way/101080881:1-400 CCGT,CCGT,-0.0,-0.0,0.0,1264.0,0
+british_isles_grid,fix,Generator,GB virtual_way/123620633:0-275 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,fix,Generator,GB virtual_way/22978843:a:1-400 CCGT,CCGT,-0.0,-0.0,0.0,940.0,0
+british_isles_grid,fix,Generator,GB virtual_way/23004415:0-400 CCGT,CCGT,-0.0,-0.0,0.0,24.0,0
+british_isles_grid,fix,Generator,GB virtual_way/25422088:1-400 CCGT,CCGT,-0.0,-0.0,0.0,77.0,0
+british_isles_grid,fix,Generator,GB virtual_way/25510979:1-400 CCGT,CCGT,-0.0,-0.0,0.0,1390.0,0
+british_isles_grid,fix,Generator,GB virtual_way/42436888:a:0-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,fix,Generator,GB virtual_way/45083560:1-400 CCGT,CCGT,-0.0,-0.0,0.0,58.0,0
+british_isles_grid,fix,Generator,GB virtual_way/55125495:0-400 CCGT,CCGT,-0.0,-0.0,0.0,60.0,0
+british_isles_grid,fix,Generator,GB virtual_way/94007288:1-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB virtual_way/97363681:0-275 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB way/102549055-275 CCGT,CCGT,-0.0,-0.0,0.0,19.0,0
+british_isles_grid,fix,Generator,GB way/1133157406-400 CCGT,CCGT,-0.0,-0.0,0.0,350.0,0
+british_isles_grid,fix,Generator,GB way/1185265742 CCGT,CCGT,-0.0,-0.0,0.0,88.8,0
+british_isles_grid,fix,Generator,GB way/121820285-275 CCGT,CCGT,-0.0,-0.0,0.0,30.0,0
+british_isles_grid,fix,Generator,GB way/127184694-400 CCGT,CCGT,-0.0,-0.0,0.0,8.0,0
+british_isles_grid,fix,Generator,GB way/1297690788-275 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,fix,Generator,GB way/133323988-400 CCGT,CCGT,-0.0,-0.0,0.0,1180.0,0
+british_isles_grid,fix,Generator,GB way/135693940-275 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB way/137050527-275 CCGT,CCGT,-0.0,-0.0,0.0,720.0,0
+british_isles_grid,fix,Generator,GB way/1386143667-400 CCGT,CCGT,-0.0,-0.0,0.0,420.0,0
+british_isles_grid,fix,Generator,GB way/1386143667-400 nuclear,nuclear,-0.0,-0.0,0.0,375.0,0
+british_isles_grid,fix,Generator,GB way/1395117766-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB way/143398451-400 CCGT,CCGT,-0.0,-0.0,0.0,40.7,0
+british_isles_grid,fix,Generator,GB way/143783006-400 CCGT,CCGT,-0.0,-0.0,0.0,2120.0,0
+british_isles_grid,fix,Generator,GB way/1468976756-400 CCGT,CCGT,-0.0,-0.0,0.0,1360.0,0
+british_isles_grid,fix,Generator,GB way/1484569034-400 CCGT,CCGT,-0.0,-0.0,0.0,715.0,0
+british_isles_grid,fix,Generator,GB way/1509150896-400 CCGT,CCGT,-0.0,-0.0,0.0,1380.0,0
+british_isles_grid,fix,Generator,GB way/160173034-400 CCGT,CCGT,-0.0,-0.0,0.0,9.0,0
+british_isles_grid,fix,Generator,GB way/160580052-400 CCGT,CCGT,-0.0,-0.0,0.0,96.0,0
+british_isles_grid,fix,Generator,GB way/20851038-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,fix,Generator,GB way/227495569-275 CCGT,CCGT,-0.0,-0.0,0.0,120.0,0
+british_isles_grid,fix,Generator,GB way/230134599-275 CCGT,CCGT,-0.0,-0.0,0.0,415.5,0
+british_isles_grid,fix,Generator,GB way/23164256-275 CCGT,CCGT,-0.0,-0.0,0.0,810.0,0
+british_isles_grid,fix,Generator,GB way/23228569-275 CCGT,CCGT,-0.0,-0.0,0.0,408.0,0
+british_isles_grid,fix,Generator,GB way/23299362-400 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,fix,Generator,GB way/23494515-275 CCGT,CCGT,-0.0,-0.0,0.0,130.0,0
+british_isles_grid,fix,Generator,GB way/25492769-275 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,fix,Generator,GB way/25935453-400 CCGT,CCGT,-0.0,-0.0,0.0,93.0,0
+british_isles_grid,fix,Generator,GB way/26678829-400 CCGT,CCGT,-0.0,-0.0,0.0,91.0,0
+british_isles_grid,fix,Generator,GB way/292470578-400 CCGT,CCGT,-0.0,-0.0,0.0,10.1,0
+british_isles_grid,fix,Generator,GB way/292471784-400 CCGT,CCGT,-0.0,-0.0,0.0,1258.0,0
+british_isles_grid,fix,Generator,GB way/295657862-275 CCGT,CCGT,-0.0,-0.0,0.0,572.0,0
+british_isles_grid,fix,Generator,GB way/311840838-275 CCGT,CCGT,-0.0,-0.0,0.0,55.0,0
+british_isles_grid,fix,Generator,GB way/311840838-275 nuclear,nuclear,-0.0,-0.0,0.0,393.0,0
+british_isles_grid,fix,Generator,GB way/314338790-400 CCGT,CCGT,-0.0,-0.0,0.0,445.0,0
+british_isles_grid,fix,Generator,GB way/315213320-275 CCGT,CCGT,-0.0,-0.0,0.0,128.0,0
+british_isles_grid,fix,Generator,GB way/32796576-400 CCGT,CCGT,-0.0,-0.0,0.0,50.0,0
+british_isles_grid,fix,Generator,GB way/339008021-275 CCGT,CCGT,-0.0,-0.0,0.0,824.0,0
+british_isles_grid,fix,Generator,GB way/33917128-400 CCGT,CCGT,-0.0,-0.0,0.0,1271.5,0
+british_isles_grid,fix,Generator,GB way/375626500-400 CCGT,CCGT,-0.0,-0.0,0.0,16.0,0
+british_isles_grid,fix,Generator,GB way/43303585-275 CCGT,CCGT,-0.0,-0.0,0.0,28.0,0
+british_isles_grid,fix,Generator,GB way/43303585-400 CCGT,CCGT,-0.0,-0.0,0.0,150.8,0
+british_isles_grid,fix,Generator,GB way/4715504-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,fix,Generator,GB way/49922626-400 CCGT,CCGT,-0.0,-0.0,0.0,45.0,0
+british_isles_grid,fix,Generator,GB way/536905500-400 CCGT,CCGT,-0.0,-0.0,0.0,515.0,0
+british_isles_grid,fix,Generator,GB way/552551706-275 CCGT,CCGT,-0.0,-0.0,0.0,1085.5,0
+british_isles_grid,fix,Generator,GB way/59736773-275 CCGT,CCGT,-0.0,-0.0,0.0,20.7,0
+british_isles_grid,fix,Generator,GB way/635829123-400 CCGT,CCGT,-0.0,-0.0,0.0,1259.0,0
+british_isles_grid,fix,Generator,GB way/677845115-400 CCGT,CCGT,-0.0,-0.0,0.0,905.0,0
+british_isles_grid,fix,Generator,GB way/701436399-400 CCGT,CCGT,-0.0,-0.0,0.0,2329.0,0
+british_isles_grid,fix,Generator,GB way/76468460-275 CCGT,CCGT,-0.0,-0.0,0.0,167.5,0
+british_isles_grid,fix,Generator,GB way/81098733-275 CCGT,CCGT,-0.0,-0.0,0.0,20.5,0
+british_isles_grid,fix,Generator,GB way/814351697-400 CCGT,CCGT,-0.0,-0.0,0.0,805.0,0
+british_isles_grid,fix,Generator,GB way/87207123-400 CCGT,CCGT,-0.0,-0.0,0.0,34.2,0
+british_isles_grid,fix,Generator,GB way/88389243-400 CCGT,CCGT,-0.0,-0.0,0.0,21.0,0
+british_isles_grid,fix,Generator,GB way/89038614-400 CCGT,CCGT,-0.0,-0.0,0.0,735.0,0
+british_isles_grid,fix,Generator,GB way/91003253-400 CCGT,CCGT,-0.0,-0.0,0.0,1772.0,0
+british_isles_grid,fix,Generator,GB way/91010711-400 CCGT,CCGT,-0.0,-0.0,0.0,115.0,0
+british_isles_grid,fix,Generator,GB way/91056548-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB way/91082448-400 CCGT,CCGT,-0.0,-0.0,0.0,420.0,0
+british_isles_grid,fix,Generator,GB way/92221420-275 CCGT,CCGT,-0.0,-0.0,0.0,8.0,0
+british_isles_grid,fix,Generator,GB way/92419253-400 CCGT,CCGT,-0.0,-0.0,0.0,23.0,0
+british_isles_grid,fix,Generator,GB way/96067520-275 CCGT,CCGT,-0.0,-0.0,0.0,18.0,0
+british_isles_grid,fix,Generator,GB way/96107758-400 CCGT,CCGT,-0.0,-0.0,0.0,20.0,0
+british_isles_grid,fix,Generator,GB way/97551518-400 nuclear,nuclear,-0.0,-0.0,0.0,409.2,0
+british_isles_grid,fix,Generator,IE virtual_relation/4872296:a:1-220 CCGT,CCGT,-0.0,-0.0,0.0,2179.5,0
+british_isles_grid,fix,Generator,IE way/1154822210-220 CCGT,CCGT,-0.0,-0.0,0.0,460.0,0
+british_isles_grid,fix,Generator,IE way/194614470-220 CCGT,CCGT,-0.0,-0.0,0.0,404.0,0
+british_isles_grid,fix,Generator,IE way/197846408-220 lignite,lignite,-0.0,-0.0,0.0,81.0,0
+british_isles_grid,fix,Generator,IE way/207331199-220 CCGT,CCGT,-0.0,-0.0,0.0,170.0,0
+british_isles_grid,fix,Generator,IE way/207339053-220 coal,coal,-0.0,-0.0,0.0,823.5,0
+british_isles_grid,fix,Generator,IE way/79803767-220 CCGT,CCGT,-0.0,-0.0,0.0,445.0,0
+british_isles_grid,fix,Generator,IE way/88144450-220 CCGT,CCGT,-0.0,-0.0,0.0,417.4,0
+british_isles_grid,fix,Generator,IE way/88462768-220 CCGT,CCGT,-0.0,-0.0,0.0,430.59999999999997,0
+british_isles_grid,fix,Link,relation/8184641-200-DC,DC,-83.22320735475972,-72.54937688514161,10.67383046961811,300.0,0
+europe_bidding_zones,base,Generator,AT00 CCGT,CCGT,4773.0,4773.0,0.0,4773.0,0
+europe_bidding_zones,base,Generator,BA00 lignite,lignite,-0.0,-0.0,0.0,1254.0,0
+europe_bidding_zones,base,Generator,BE00 CCGT,CCGT,5646.2,5646.2,0.0,5646.2,0
+europe_bidding_zones,base,Generator,BE00 nuclear,nuclear,3538.944,1228.8,2310.1440000000002,1228.8,1081.3440000000003
+europe_bidding_zones,base,Generator,BG00 CCGT,CCGT,761.0,761.0,0.0,761.0,0
+europe_bidding_zones,base,Generator,BG00 coal,coal,-0.0,-0.0,0.0,1083.6000000000001,0
+europe_bidding_zones,base,Generator,BG00 lignite,lignite,-0.0,-0.0,0.0,3220.2,0
+europe_bidding_zones,base,Generator,BG00 nuclear,nuclear,1763.84,624.0,1139.84,624.0,515.8399999999999
+europe_bidding_zones,base,Generator,CH00 CCGT,CCGT,209.8,209.8,0.0,209.8,0
+europe_bidding_zones,base,Generator,CH00 nuclear,nuclear,2729.79,928.5,1801.29,928.5,872.79
+europe_bidding_zones,base,Generator,CZ00 CCGT,CCGT,1769.0,1769.0,0.0,1769.0,0
+europe_bidding_zones,base,Generator,CZ00 coal,coal,-0.0,-0.0,0.0,1295.1000000000001,0
+europe_bidding_zones,base,Generator,CZ00 lignite,lignite,-0.0,-0.0,0.0,5325.36,0
+europe_bidding_zones,base,Generator,CZ00 nuclear,nuclear,3356.184,1249.2,2106.9840000000004,1249.2,857.7840000000003
+europe_bidding_zones,base,Generator,DE00 CCGT,CCGT,-0.0,-0.0,0.0,32827.97039,0
+europe_bidding_zones,base,Generator,DE00 OCGT,OCGT,-0.0,-0.0,0.0,6915.514726000001,0
+europe_bidding_zones,base,Generator,DE00 coal,coal,20754.145,18678.7305,2075.414499999999,18678.7305,0
+europe_bidding_zones,base,Generator,DE00 lignite,lignite,-0.0,11678.8326,11678.8326,11678.8326,0
+europe_bidding_zones,base,Generator,DKE1 CCGT,CCGT,1334.5227479696782,1499.0,164.47725203032178,1499.0,0
+europe_bidding_zones,base,Generator,DKW1 CCGT,CCGT,1254.2,1254.2,0.0,1254.2,0
+europe_bidding_zones,base,Generator,DKW1 coal,coal,-0.0,-0.0,0.0,644.4,0
+europe_bidding_zones,base,Generator,EE00 CCGT,CCGT,207.0,207.0,0.0,207.0,0
+europe_bidding_zones,base,Generator,ES00 CCGT,CCGT,-0.0,28380.999999999996,28380.999999999996,28380.999999999996,0
+europe_bidding_zones,base,Generator,ES00 coal,coal,-0.0,-0.0,0.0,1959.4799999999998,0
+europe_bidding_zones,base,Generator,ES00 lignite,lignite,-0.0,-0.0,0.0,306.0,0
+europe_bidding_zones,base,Generator,ES00 nuclear,nuclear,6459.776,2222.4,4237.376,2222.4,2014.976
+europe_bidding_zones,base,Generator,FI00 CCGT,CCGT,1946.6000000000001,1946.6000000000001,0.0,1946.6000000000001,0
+europe_bidding_zones,base,Generator,FI00 coal,coal,-0.0,-0.0,0.0,1163.88,0
+europe_bidding_zones,base,Generator,FI00 lignite,lignite,-0.0,-0.0,0.0,90.0,0
+europe_bidding_zones,base,Generator,FI00 nuclear,nuclear,3859.37,1386.6,2472.77,1386.6,1086.17
+europe_bidding_zones,base,Generator,FR00 CCGT,CCGT,3102.90072202937,10298.2,7195.299277970631,10298.2,0
+europe_bidding_zones,base,Generator,FR00 coal,coal,-0.0,-0.0,0.0,1246.5,0
+europe_bidding_zones,base,Generator,FR00 lignite,lignite,-0.0,-0.0,0.0,586.1999999999999,0
+europe_bidding_zones,base,Generator,FR00 nuclear,nuclear,46968.35,19707.0,27261.35,19707.0,7554.3499999999985
+europe_bidding_zones,base,Generator,GB00 CCGT,CCGT,23378.813031900834,34602.8,11223.986968099169,34602.8,0
+europe_bidding_zones,base,Generator,GB00 nuclear,nuclear,4717.548,1960.1999999999998,2757.348,1960.1999999999998,797.1480000000001
+europe_bidding_zones,base,Generator,GBNI CCGT,CCGT,-0.0,271.9110429026113,271.9110429026113,1959.5,0
+europe_bidding_zones,base,Generator,GR00 CCGT,CCGT,6720.3,6720.3,0.0,6720.3,0
+europe_bidding_zones,base,Generator,GR00 lignite,lignite,-0.0,-0.0,0.0,1923.0,0
+europe_bidding_zones,base,Generator,HR00 CCGT,CCGT,1005.8,1005.8,0.0,1005.8,0
+europe_bidding_zones,base,Generator,HR00 coal,coal,-0.0,-0.0,0.0,307.8,0
+europe_bidding_zones,base,Generator,HU00 CCGT,CCGT,3197.5,3197.5,0.0,3197.5,0
+europe_bidding_zones,base,Generator,HU00 lignite,lignite,-0.0,-0.0,0.0,680.4,0
+europe_bidding_zones,base,Generator,HU00 nuclear,nuclear,1822.2730000000001,608.1,1214.1730000000002,608.1,606.0730000000002
+europe_bidding_zones,base,Generator,IE00 CCGT,CCGT,4506.499999999999,4506.499999999999,0.0,4506.499999999999,0
+europe_bidding_zones,base,Generator,IE00 coal,coal,-0.0,-0.0,0.0,823.5,0
+europe_bidding_zones,base,Generator,IE00 lignite,lignite,-0.0,-0.0,0.0,81.0,0
+europe_bidding_zones,base,Generator,ITCA CCGT,CCGT,3499.0,3499.0,0.0,3499.0,0
+europe_bidding_zones,base,Generator,ITCN CCGT,CCGT,735.485306875775,1022.4465987323399,286.9612918565649,2119.0,0
+europe_bidding_zones,base,Generator,ITCO CCGT,CCGT,133.0,133.0,0.0,133.0,0
+europe_bidding_zones,base,Generator,ITCS CCGT,CCGT,10943.6,10943.6,0.0,10943.6,0
+europe_bidding_zones,base,Generator,ITCS coal,coal,-0.0,-0.0,0.0,1782.0,0
+europe_bidding_zones,base,Generator,ITN1 CCGT,CCGT,-0.0,-0.0,0.0,25696.1,0
+europe_bidding_zones,base,Generator,ITS1 CCGT,CCGT,5239.7,5239.7,0.0,5239.7,0
+europe_bidding_zones,base,Generator,ITS1 coal,coal,-0.0,-0.0,0.0,2376.0,0
+europe_bidding_zones,base,Generator,ITSA CCGT,CCGT,736.0,736.0,0.0,736.0,0
+europe_bidding_zones,base,Generator,ITSA coal,coal,-0.0,-0.0,0.0,1107.0,0
+europe_bidding_zones,base,Generator,ITSI CCGT,CCGT,3238.0,3238.0,0.0,3238.0,0
+europe_bidding_zones,base,Generator,LT00 CCGT,CCGT,322.36848040894114,905.6710049371434,583.3025245282022,1172.0,0
+europe_bidding_zones,base,Generator,LV00 CCGT,CCGT,-0.0,-0.0,0.0,1087.0,0
+europe_bidding_zones,base,Generator,ME00 lignite,lignite,-0.0,-0.0,0.0,135.0,0
+europe_bidding_zones,base,Generator,MK00 CCGT,CCGT,220.0,220.0,0.0,220.0,0
+europe_bidding_zones,base,Generator,MK00 lignite,lignite,-0.0,-0.0,0.0,494.4,0
+europe_bidding_zones,base,Generator,NL00 CCGT,CCGT,-0.0,-0.0,0.0,16546.5,0
+europe_bidding_zones,base,Generator,NL00 coal,coal,-0.0,4235.400000000001,4235.400000000001,4235.400000000001,0
+europe_bidding_zones,base,Generator,NL00 nuclear,nuclear,409.94,154.5,255.44,154.5,100.94
+europe_bidding_zones,base,Generator,NON1 CCGT,CCGT,-0.0,-0.0,0.0,459.0,0
+europe_bidding_zones,base,Generator,NOS0 CCGT,CCGT,-0.0,304.4,304.4,304.4,0
+europe_bidding_zones,base,Generator,PL00 CCGT,CCGT,5180.0,5180.0,0.0,5180.0,0
+europe_bidding_zones,base,Generator,PL00 coal,coal,3590.4896157664093,14320.663415736293,10730.173799969883,15157.35,0
+europe_bidding_zones,base,Generator,PL00 lignite,lignite,-0.0,-0.0,0.0,4169.4,0
+europe_bidding_zones,base,Generator,PT00 CCGT,CCGT,4650.09,4650.09,0.0,4650.09,0
+europe_bidding_zones,base,Generator,RO00 CCGT,CCGT,3754.8,3754.8,0.0,3754.8,0
+europe_bidding_zones,base,Generator,RO00 coal,coal,-0.0,234.0,234.0,234.0,0
+europe_bidding_zones,base,Generator,RO00 lignite,lignite,-0.0,-0.0,0.0,2856.0,0
+europe_bidding_zones,base,Generator,RO00 nuclear,nuclear,1241.68,423.3,818.3800000000001,423.3,395.0800000000001
+europe_bidding_zones,base,Generator,RS00 CCGT,CCGT,624.0,624.0,0.0,624.0,0
+europe_bidding_zones,base,Generator,RS00 lignite,lignite,-0.0,-0.0,0.0,2890.2,0
+europe_bidding_zones,base,Generator,SE01 CCGT,CCGT,-0.0,100.0,100.0,100.0,0
+europe_bidding_zones,base,Generator,SE03 CCGT,CCGT,-0.0,420.0,420.0,420.0,0
+europe_bidding_zones,base,Generator,SE03 nuclear,nuclear,2798.152,1033.8,1764.352,1033.8,730.5520000000001
+europe_bidding_zones,base,Generator,SE04 CCGT,CCGT,-0.0,556.0,556.0,556.0,0
+europe_bidding_zones,base,Generator,SE04 nuclear,nuclear,3035.2560000000003,1121.3999999999999,1913.8560000000004,1121.3999999999999,792.4560000000006
+europe_bidding_zones,base,Generator,SI00 CCGT,CCGT,198.0,198.0,0.0,198.0,0
+europe_bidding_zones,base,Generator,SI00 coal,coal,-0.0,111.60000000000001,111.60000000000001,111.60000000000001,0
+europe_bidding_zones,base,Generator,SI00 lignite,lignite,-0.0,-0.0,0.0,813.0,0
+europe_bidding_zones,base,Generator,SI00 nuclear,nuclear,658.662,218.1,440.562,218.1,222.46200000000002
+europe_bidding_zones,base,Generator,SK00 CCGT,CCGT,1076.0,1076.0,0.0,1076.0,0
+europe_bidding_zones,base,Generator,SK00 coal,coal,-0.0,-0.0,0.0,296.1,0
+europe_bidding_zones,base,Generator,SK00 nuclear,nuclear,2130.002,741.3,1388.702,741.3,647.402
+europe_bidding_zones,base,Link,DE00-NOS0-DC,DC,-1400.0,-300.0,1100.0,300.0,800.0
+europe_bidding_zones,base,Link,NOS0-DE00-DC,DC,1400.0,300.0,1100.0,300.0,800.0
+europe_bidding_zones,fix,Generator,AT00 CCGT,CCGT,4773.0,4773.0,0.0,4773.0,0
+europe_bidding_zones,fix,Generator,BA00 lignite,lignite,-0.0,-0.0,0.0,1254.0,0
+europe_bidding_zones,fix,Generator,BE00 CCGT,CCGT,5646.2,5646.2,0.0,5646.2,0
+europe_bidding_zones,fix,Generator,BE00 nuclear,nuclear,3538.944,3538.944,0.0,1228.8,0
+europe_bidding_zones,fix,Generator,BG00 CCGT,CCGT,761.0,761.0,0.0,761.0,0
+europe_bidding_zones,fix,Generator,BG00 coal,coal,-0.0,-0.0,0.0,1083.6000000000001,0
+europe_bidding_zones,fix,Generator,BG00 lignite,lignite,-0.0,-0.0,0.0,3220.2,0
+europe_bidding_zones,fix,Generator,BG00 nuclear,nuclear,1763.84,1763.84,0.0,624.0,0
+europe_bidding_zones,fix,Generator,CH00 CCGT,CCGT,209.8,209.8,0.0,209.8,0
+europe_bidding_zones,fix,Generator,CH00 nuclear,nuclear,2729.79,2729.79,0.0,928.5,0
+europe_bidding_zones,fix,Generator,CZ00 CCGT,CCGT,1769.0,1769.0,0.0,1769.0,0
+europe_bidding_zones,fix,Generator,CZ00 coal,coal,-0.0,-0.0,0.0,1295.1000000000001,0
+europe_bidding_zones,fix,Generator,CZ00 lignite,lignite,-0.0,-0.0,0.0,5325.36,0
+europe_bidding_zones,fix,Generator,CZ00 nuclear,nuclear,3356.184,3356.184,0.0,1249.2,0
+europe_bidding_zones,fix,Generator,DE00 CCGT,CCGT,-0.0,-0.0,0.0,32827.97039,0
+europe_bidding_zones,fix,Generator,DE00 OCGT,OCGT,-0.0,-0.0,0.0,6915.514726000001,0
+europe_bidding_zones,fix,Generator,DE00 coal,coal,20754.145,20754.145,0.0,18678.7305,0
+europe_bidding_zones,fix,Generator,DE00 lignite,lignite,-0.0,-0.0,0.0,11678.8326,0
+europe_bidding_zones,fix,Generator,DKE1 CCGT,CCGT,1334.5227479696782,1499.0,164.47725203032178,1499.0,0
+europe_bidding_zones,fix,Generator,DKW1 CCGT,CCGT,1254.2,1254.2,0.0,1254.2,0
+europe_bidding_zones,fix,Generator,DKW1 coal,coal,-0.0,-0.0,0.0,644.4,0
+europe_bidding_zones,fix,Generator,EE00 CCGT,CCGT,207.0,207.0,0.0,207.0,0
+europe_bidding_zones,fix,Generator,ES00 CCGT,CCGT,-0.0,22723.42860267596,22723.42860267596,28380.999999999996,0
+europe_bidding_zones,fix,Generator,ES00 coal,coal,-0.0,-0.0,0.0,1959.4799999999998,0
+europe_bidding_zones,fix,Generator,ES00 lignite,lignite,-0.0,-0.0,0.0,306.0,0
+europe_bidding_zones,fix,Generator,ES00 nuclear,nuclear,6459.776,6459.776,0.0,2222.4,0
+europe_bidding_zones,fix,Generator,FI00 CCGT,CCGT,1946.6000000000001,1946.6000000000001,0.0,1946.6000000000001,0
+europe_bidding_zones,fix,Generator,FI00 coal,coal,-0.0,-0.0,0.0,1163.88,0
+europe_bidding_zones,fix,Generator,FI00 lignite,lignite,-0.0,-0.0,0.0,90.0,0
+europe_bidding_zones,fix,Generator,FI00 nuclear,nuclear,3859.37,3859.37,0.0,1386.6,0
+europe_bidding_zones,fix,Generator,FR00 CCGT,CCGT,3102.90072202937,10298.2,7195.299277970631,10298.2,0
+europe_bidding_zones,fix,Generator,FR00 coal,coal,-0.0,-0.0,0.0,1246.5,0
+europe_bidding_zones,fix,Generator,FR00 lignite,lignite,-0.0,-0.0,0.0,586.1999999999999,0
+europe_bidding_zones,fix,Generator,FR00 nuclear,nuclear,46968.35,46968.35,0.0,19707.0,0
+europe_bidding_zones,fix,Generator,GB00 CCGT,CCGT,23378.813031900834,33684.449992530725,10305.63696062989,34602.8,0
+europe_bidding_zones,fix,Generator,GB00 nuclear,nuclear,4717.548,4717.548,0.0,1960.1999999999998,0
+europe_bidding_zones,fix,Generator,GBNI CCGT,CCGT,-0.0,-0.0,0.0,1959.5,0
+europe_bidding_zones,fix,Generator,GR00 CCGT,CCGT,6720.3,6720.3,0.0,6720.3,0
+europe_bidding_zones,fix,Generator,GR00 lignite,lignite,-0.0,-0.0,0.0,1923.0,0
+europe_bidding_zones,fix,Generator,HR00 CCGT,CCGT,1005.8,1005.8,0.0,1005.8,0
+europe_bidding_zones,fix,Generator,HR00 coal,coal,-0.0,-0.0,0.0,307.8,0
+europe_bidding_zones,fix,Generator,HU00 CCGT,CCGT,3197.5,3197.5,0.0,3197.5,0
+europe_bidding_zones,fix,Generator,HU00 lignite,lignite,-0.0,-0.0,0.0,680.4,0
+europe_bidding_zones,fix,Generator,HU00 nuclear,nuclear,1822.2730000000001,1822.2730000000001,0.0,608.1,0
+europe_bidding_zones,fix,Generator,IE00 CCGT,CCGT,4506.499999999999,4506.499999999999,0.0,4506.499999999999,0
+europe_bidding_zones,fix,Generator,IE00 coal,coal,-0.0,-0.0,0.0,823.5,0
+europe_bidding_zones,fix,Generator,IE00 lignite,lignite,-0.0,-0.0,0.0,81.0,0
+europe_bidding_zones,fix,Generator,ITCA CCGT,CCGT,3499.0,3499.0,0.0,3499.0,0
+europe_bidding_zones,fix,Generator,ITCN CCGT,CCGT,735.485306875775,1022.4465987323399,286.9612918565649,2119.0,0
+europe_bidding_zones,fix,Generator,ITCO CCGT,CCGT,133.0,133.0,0.0,133.0,0
+europe_bidding_zones,fix,Generator,ITCS CCGT,CCGT,10943.6,10943.6,0.0,10943.6,0
+europe_bidding_zones,fix,Generator,ITCS coal,coal,-0.0,-0.0,0.0,1782.0,0
+europe_bidding_zones,fix,Generator,ITN1 CCGT,CCGT,-0.0,-0.0,0.0,25696.1,0
+europe_bidding_zones,fix,Generator,ITS1 CCGT,CCGT,5239.7,5239.7,0.0,5239.7,0
+europe_bidding_zones,fix,Generator,ITS1 coal,coal,-0.0,-0.0,0.0,2376.0,0
+europe_bidding_zones,fix,Generator,ITSA CCGT,CCGT,736.0,736.0,0.0,736.0,0
+europe_bidding_zones,fix,Generator,ITSA coal,coal,-0.0,-0.0,0.0,1107.0,0
+europe_bidding_zones,fix,Generator,ITSI CCGT,CCGT,3238.0,3238.0,0.0,3238.0,0
+europe_bidding_zones,fix,Generator,LT00 CCGT,CCGT,322.36848040894114,683.0170377690717,360.6485573601306,1172.0,0
+europe_bidding_zones,fix,Generator,LV00 CCGT,CCGT,-0.0,-0.0,0.0,1087.0,0
+europe_bidding_zones,fix,Generator,ME00 lignite,lignite,-0.0,-0.0,0.0,135.0,0
+europe_bidding_zones,fix,Generator,MK00 CCGT,CCGT,220.0,220.0,0.0,220.0,0
+europe_bidding_zones,fix,Generator,MK00 lignite,lignite,-0.0,-0.0,0.0,494.4,0
+europe_bidding_zones,fix,Generator,NL00 CCGT,CCGT,-0.0,-0.0,0.0,16546.5,0
+europe_bidding_zones,fix,Generator,NL00 coal,coal,-0.0,-0.0,0.0,4235.400000000001,0
+europe_bidding_zones,fix,Generator,NL00 nuclear,nuclear,409.94,409.94,0.0,154.5,0
+europe_bidding_zones,fix,Generator,NON1 CCGT,CCGT,-0.0,-0.0,0.0,459.0,0
+europe_bidding_zones,fix,Generator,NOS0 CCGT,CCGT,-0.0,304.4,304.4,304.4,0
+europe_bidding_zones,fix,Generator,PL00 CCGT,CCGT,5180.0,5180.0,0.0,5180.0,0
+europe_bidding_zones,fix,Generator,PL00 coal,coal,3590.4896157664093,4131.790844368037,541.3012286016278,15157.35,0
+europe_bidding_zones,fix,Generator,PL00 lignite,lignite,-0.0,-0.0,0.0,4169.4,0
+europe_bidding_zones,fix,Generator,PT00 CCGT,CCGT,4650.09,4650.09,0.0,4650.09,0
+europe_bidding_zones,fix,Generator,RO00 CCGT,CCGT,3754.8,3754.8,0.0,3754.8,0
+europe_bidding_zones,fix,Generator,RO00 coal,coal,-0.0,-0.0,0.0,234.0,0
+europe_bidding_zones,fix,Generator,RO00 lignite,lignite,-0.0,-0.0,0.0,2856.0,0
+europe_bidding_zones,fix,Generator,RO00 nuclear,nuclear,1241.68,1241.68,0.0,423.3,0
+europe_bidding_zones,fix,Generator,RS00 CCGT,CCGT,624.0,624.0,0.0,624.0,0
+europe_bidding_zones,fix,Generator,RS00 lignite,lignite,-0.0,-0.0,0.0,2890.2,0
+europe_bidding_zones,fix,Generator,SE01 CCGT,CCGT,-0.0,100.0,100.0,100.0,0
+europe_bidding_zones,fix,Generator,SE03 CCGT,CCGT,-0.0,420.0,420.0,420.0,0
+europe_bidding_zones,fix,Generator,SE03 nuclear,nuclear,2798.152,2798.152,0.0,1033.8,0
+europe_bidding_zones,fix,Generator,SE04 CCGT,CCGT,-0.0,556.0,556.0,556.0,0
+europe_bidding_zones,fix,Generator,SE04 nuclear,nuclear,3035.2560000000003,3035.2560000000003,0.0,1121.3999999999999,0
+europe_bidding_zones,fix,Generator,SI00 CCGT,CCGT,198.0,198.0,0.0,198.0,0
+europe_bidding_zones,fix,Generator,SI00 coal,coal,-0.0,-0.0,0.0,111.60000000000001,0
+europe_bidding_zones,fix,Generator,SI00 lignite,lignite,-0.0,-0.0,0.0,813.0,0
+europe_bidding_zones,fix,Generator,SI00 nuclear,nuclear,658.662,658.662,0.0,218.1,0
+europe_bidding_zones,fix,Generator,SK00 CCGT,CCGT,1076.0,1076.0,0.0,1076.0,0
+europe_bidding_zones,fix,Generator,SK00 coal,coal,-0.0,-0.0,0.0,296.1,0
+europe_bidding_zones,fix,Generator,SK00 nuclear,nuclear,2130.002,2130.002,0.0,741.3,0
+europe_bidding_zones,fix,Link,DE00-NOS0-DC,DC,-1400.0,-1400.0,0.0,300.0,0
+europe_bidding_zones,fix,Link,NOS0-DE00-DC,DC,1400.0,1400.0,0.0,300.0,0
